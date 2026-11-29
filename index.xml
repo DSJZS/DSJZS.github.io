@@ -10,6 +10,14 @@
     <atom:link href="https://blog.oyuanzi.top/index.xml" rel="self" type="application/rss+xml" />
     
     <item>
+      <title>HTTPS 原理</title>
+      <link>https://blog.oyuanzi.top/cn/2026/11/https-%E5%8E%9F%E7%90%86/</link>
+      <pubDate>Sun, 29 Nov 2026 18:48:19 +0800</pubDate>
+      <guid>https://blog.oyuanzi.top/cn/2026/11/https-%E5%8E%9F%E7%90%86/</guid>
+      <description>&lt;h2 id=&#34;前言&#34;&gt;前言&lt;/h2&gt;&#xA;&lt;p&gt;最近折腾服务器时，需要让浏览器通过 HTTPS 与我的服务器通信，因此了解了一下 HTTPS 相关的知识，比如证书签发之类的。&lt;/p&gt;&#xA;&lt;p&gt;当然，我只是一个初学者，只能说个大概，解释一下服务器为了支持 HTTPS 访问，为什么需要配置证书。&lt;/p&gt;</description>
+    </item>
+    
+    <item>
       <title>音乐播放</title>
       <link>https://blog.oyuanzi.top/cn/2026/11/%E5%8D%9A%E5%AE%A2%E5%BC%80%E5%8F%918%E9%9F%B3%E4%B9%90%E6%92%AD%E6%94%BE/</link>
       <pubDate>Mon, 23 Nov 2026 16:27:26 +0800</pubDate>

@@ -10,6 +10,14 @@
     <atom:link href="https://blog.oyuanzi.top/categories/%E7%AB%99%E5%8A%A1/index.xml" rel="self" type="application/rss+xml" />
     
     <item>
+      <title>永久链接</title>
+      <link>https://blog.oyuanzi.top/cn/posts/hugo-permalink/</link>
+      <pubDate>Mon, 30 Nov 2026 13:40:00 +0800</pubDate>
+      <guid>https://blog.oyuanzi.top/cn/posts/hugo-permalink/</guid>
+      <description>&lt;h2 id=&#34;前言&#34;&gt;前言&lt;/h2&gt;&#xA;&lt;p&gt;最近发现了&lt;strong&gt;永久链接&lt;/strong&gt;这个概念，仔细了解后，发现它能解决我当前遇到的一个问题。&lt;/p&gt;&#xA;&lt;h2 id=&#34;问题&#34;&gt;问题&lt;/h2&gt;&#xA;&lt;p&gt;我用的这个 Hugo 主题原来默认使用 &lt;code&gt;/cn/:year/:month/:slug/&lt;/code&gt; 格式生成 URL。&lt;/p&gt;&#xA;&lt;p&gt;我主要发布中文文章，所以标题也都是中文，而 &lt;code&gt;:slug&lt;/code&gt; 默认会用标题替换，这就带来了几个问题：&lt;/p&gt;</description>
+    </item>
+    
+    <item>
       <title>音乐播放</title>
       <link>https://blog.oyuanzi.top/cn/posts/blog-dev-08-music-player/</link>
       <pubDate>Mon, 23 Nov 2026 16:27:26 +0800</pubDate>

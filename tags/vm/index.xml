@@ -11,9 +11,9 @@
     
     <item>
       <title>在虚拟化环境下配置开发环境</title>
-      <link>https://blog.oyuanzi.top/cn/2026/08/%E5%BC%80%E5%8F%91%E5%AE%9E%E8%B7%B5%E5%AD%A6%E4%B9%A0%E8%AE%B0%E5%BD%954%E5%9C%A8%E8%99%9A%E6%8B%9F%E5%8C%96%E7%8E%AF%E5%A2%83%E4%B8%8B%E9%85%8D%E7%BD%AE%E5%BC%80%E5%8F%91%E7%8E%AF%E5%A2%83/</link>
+      <link>https://blog.oyuanzi.top/cn/posts/dev-practice-04-virtualized-dev-environment/</link>
       <pubDate>Mon, 17 Aug 2026 09:57:55 +0800</pubDate>
-      <guid>https://blog.oyuanzi.top/cn/2026/08/%E5%BC%80%E5%8F%91%E5%AE%9E%E8%B7%B5%E5%AD%A6%E4%B9%A0%E8%AE%B0%E5%BD%954%E5%9C%A8%E8%99%9A%E6%8B%9F%E5%8C%96%E7%8E%AF%E5%A2%83%E4%B8%8B%E9%85%8D%E7%BD%AE%E5%BC%80%E5%8F%91%E7%8E%AF%E5%A2%83/</guid>
+      <guid>https://blog.oyuanzi.top/cn/posts/dev-practice-04-virtualized-dev-environment/</guid>
       <description>&lt;h2 id=&#34;前言&#34;&gt;前言&lt;/h2&gt;&#xA;&lt;p&gt;这篇文章要讲的内容和标题一样，就是怎么在虚拟化环境下配置开发环境。经过实习期间大大小小的开发环境配置，以及诸多的炸机体验，我认为在虚拟化环境下配置开发环境比较好。&lt;/p&gt;</description>
     </item>
     

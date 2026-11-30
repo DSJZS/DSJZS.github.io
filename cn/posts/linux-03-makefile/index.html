@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    
+    
+    <title>如何愉快(?)地使用Makefile - Yuan&#39;s Blog</title>
+    <meta property="og:title" content="如何愉快(?)地使用Makefile - Yuan&#39;s Blog">
+    
+    
+      
+      <meta name="description" content="本来打算在这个文章里写的，但是拖更了好久，打算不在 Linux 开发系列里完成这篇文章，而是开一个单独的 Makefile 系列。
+[&amp;hellip;] 由于这个文章已经占了一个 Linux 开发系列的序号，所以不删除了，留一个跳转链接好了。">
+      
+    
+
+    
+
+    
+
+    
+    <link rel="stylesheet" href="/css/style.css">
+    
+    <link rel="stylesheet" href="/css/fonts.css">
+    
+    <link rel="stylesheet" href="/css/custom.css">
+    
+    <link rel="icon" href="/img/favicon.ico">
+<link rel="stylesheet" href="https://indestructibletype.com/fonts/Jost.css">
+
+  </head>
+
+  
+  
+  
+  
+  <body class="single cn">
+    <div class="crop-h"></div><div class="crop-v"></div><div class="crop-c"></div>
+    <nav class="nav-top small">
+    <div class="logo">
+    
+      
+      
+      <a href="/">
+      
+      <img src="/img/avatar.png" alt="Yuan&#39;s Blog" />
+      
+      </a>
+    
+    </div>
+    <div class="menu"><span><a href="/">首页</a></span>
+      <span><a href="/cn/about/">关于</a></span>
+      <span><a href="/cn/series/">系列</a></span>
+      <span><a href="/cn/tech/">技术</a></span>
+      <span><a href="/cn/life/">生活</a></span>
+      <span class="active"><a href="/cn/">归档</a></span>
+      <span class="optional"><a href="/en/about/">EN</a></span>
+      
+    </div>
+    </nav>
+
+
+
+
+<div class="article-meta">
+<h1 class="title">如何愉快(?)地使用Makefile</h1>
+
+
+<h3 class="meta-line post-meta-line">
+  <span>
+  
+
+
+
+
+
+
+<span class="author">成元</span>
+<span class="meta-sep"> / </span>
+<span class="date">2026-02-19</span><span class="meta-sep"> / </span>
+<span class="word-count">约 90 字</span>
+<span class="meta-sep"> / </span>
+<span class="reading-time">预计阅读 1 分钟</span>
+<span class="meta-sep"> / </span>
+<span class="page-views"><span id="vercount_value_page_pv">—</span> 次浏览</span>
+
+
+  </span>
+  <span class="term"><span>&lt; </span><a href="/categories/%E6%95%99%E7%A8%8B/" class="term-cat">教程</a><span>, </span><a href="/categories/%E7%AC%94%E8%AE%B0/" class="term-cat">笔记</a><span> &gt;</span><span class="term-sep"> • </span><span>[ </span><a href="/tags/linux/" class="term-tag">Linux</a><span>, </span><a href="/tags/makefile/" class="term-tag">Makefile</a><span>, </span><a href="/tags/c/" class="term-tag">C</a><span>, </span><a href="/tags/c&#43;&#43;/" class="term-tag">C&#43;&#43;</a><span> ]</span></span>
+</h3>
+
+</div>
+
+<div class="main">
+
+
+
+<h2 id="前言">前言</h2>
+<p>本来打算在这个文章里写的，但是拖更了好久，打算不在 Linux 开发系列里完成这篇文章，而是开一个单独的 Makefile 系列。</p>
+<p>由于这个文章已经占了一个 Linux 开发系列的序号，所以不删除了，留一个跳转链接好了。</p>
+
+<nav class="post-nav fullwidth">
+  <span>&larr; <a href="/cn/posts/linux-04-cross-compiling/">如何愉快(?)地交叉编译</a></span>
+  <span><a href="/cn/posts/linux-02-debian-package-manager/">如何愉快(?)地使用Debian系包管理工具</a> &rarr;</span>
+</nav>
+<hr>
+<div class="giscus-comments fullwidth">
+<script src="https://giscus.app/client.js"
+  data-repo="DSJZS/DSJZS.github.io"
+  data-repo-id="R_kgDOQuMMVg"
+  data-category="Announcements"
+  data-category-id="DIC_kwDOQuMMVs4C0OeT"
+  data-mapping="pathname"
+  data-strict="0"
+  data-reactions-enabled="1"
+  data-emit-metadata="0"
+  data-input-position="bottom"
+  data-theme="preferred_color_scheme"
+  data-lang="zh-CN"
+  crossorigin="anonymous"
+  async>
+</script>
+</div>
+
+</div>
+  <footer class="small">
+  <script src="//cdn.jsdelivr.net/npm/@xiee/utils/js/heading-anchor.min.js" defer></script>
+<script src="https://events.vercount.one/js" defer></script>
+  
+  
+  <hr/>
+  
+  
+  <p class="nav-bottom">
+    <span>© 成元 2025 - 2026</span>
+    <span class="menu-bottom">
+
+
+
+  
+
+
+<a href="https://creativecommons.org/licenses/by-nc-sa/4.0/">版权</a>
+<a href="/cn/index.xml" type="application/rss+xml" title="RSS 订阅">订阅</a>
+<a href="#">登顶</a>
+
+</span>
+  </p>
+  
+  </footer>
+  </body>
+</html>
+

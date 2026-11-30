@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>Nginx on Yuan&#39;s Blog</title>
+    <link>https://blog.oyuanzi.top/tags/nginx/</link>
+    <description>Recent content in Nginx on Yuan&#39;s Blog</description>
+    <generator>Hugo</generator>
+    <language>zh-cn</language>
+    <copyright>成元</copyright>
+    <atom:link href="https://blog.oyuanzi.top/tags/nginx/index.xml" rel="self" type="application/rss+xml" />
+    
+    <item>
+      <title>初识 Nginx</title>
+      <link>https://blog.oyuanzi.top/cn/posts/post-20261130-142307/</link>
+      <pubDate>Mon, 30 Nov 2026 14:23:07 +0800</pubDate>
+      <guid>https://blog.oyuanzi.top/cn/posts/post-20261130-142307/</guid>
+      <description>&lt;h2 id=&#34;前言&#34;&gt;前言&lt;/h2&gt;&#xA;&lt;p&gt;最近为了配置网站，初步了解了一下 Nginx，发现这个工具确实厉害，解决我以前思考的很多问题，因此这里记录并整理一下我学的到东西。&lt;/p&gt;&#xA;&lt;h2 id=&#34;nginx-的作用&#34;&gt;Nginx 的作用&lt;/h2&gt;&#xA;&lt;p&gt;Nginx 主要有三个功能：&lt;/p&gt;</description>
+    </item>
+    
+  </channel>
+</rss>

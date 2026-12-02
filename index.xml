@@ -10,6 +10,14 @@
     <atom:link href="https://blog.oyuanzi.top/index.xml" rel="self" type="application/rss+xml" />
     
     <item>
+      <title>通过 frp 的端口转发功能实现内网穿透</title>
+      <link>https://blog.oyuanzi.top/cn/posts/frp-port-forwarding-intranet-access/</link>
+      <pubDate>Wed, 02 Dec 2026 22:33:51 +0800</pubDate>
+      <guid>https://blog.oyuanzi.top/cn/posts/frp-port-forwarding-intranet-access/</guid>
+      <description>&lt;h2 id=&#34;前言&#34;&gt;前言&lt;/h2&gt;&#xA;&lt;p&gt;在《&lt;a href=&#34;https://blog.oyuanzi.top/cn/posts/ssh-port-forwarding-intranet-access/&#34;&gt;通过 SSH 端口转发实现内网穿透&lt;/a&gt;》一文中我也说到，本来我是想直接学 frp 的，结果半路去学了用 SSH 实现内网穿透。&lt;/p&gt;&#xA;&lt;p&gt;不过，后来和好朋友们一起联机玩游戏时，发现还是得用 frp 之类的软件。SSH 用来接入 shell 控制设备还行，用来玩游戏就有点不稳定。&lt;/p&gt;</description>
+    </item>
+    
+    <item>
       <title>通过 SSH 的端口转发功能实现内网穿透</title>
       <link>https://blog.oyuanzi.top/cn/posts/ssh-port-forwarding-intranet-access/</link>
       <pubDate>Tue, 01 Dec 2026 21:35:47 +0800</pubDate>

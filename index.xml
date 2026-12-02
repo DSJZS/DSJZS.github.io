@@ -10,7 +10,7 @@
     <atom:link href="https://blog.oyuanzi.top/index.xml" rel="self" type="application/rss+xml" />
     
     <item>
-      <title>利用云服务器实现基于 SSH 端口转发的内网穿透</title>
+      <title>通过 SSH 的端口转发功能实现内网穿透</title>
       <link>https://blog.oyuanzi.top/cn/posts/ssh-port-forwarding-intranet-access/</link>
       <pubDate>Tue, 01 Dec 2026 21:35:47 +0800</pubDate>
       <guid>https://blog.oyuanzi.top/cn/posts/ssh-port-forwarding-intranet-access/</guid>

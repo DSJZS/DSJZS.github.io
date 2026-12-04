@@ -11,9 +11,9 @@
     
     <item>
       <title>HTTPS 加密原理学习记录</title>
-      <link>https://blog.oyuanzi.top/cn/posts/https-encryption-basics/</link>
+      <link>https://blog.oyuanzi.top/cn/https-encryption-basics/</link>
       <pubDate>Sun, 29 Nov 2026 18:48:19 +0800</pubDate>
-      <guid>https://blog.oyuanzi.top/cn/posts/https-encryption-basics/</guid>
+      <guid>https://blog.oyuanzi.top/cn/https-encryption-basics/</guid>
       <description>&lt;h2 id=&#34;前言&#34;&gt;前言&lt;/h2&gt;&#xA;&lt;p&gt;最近折腾服务器时，需要让浏览器通过 HTTPS 与我的服务器通信，因此了解了一下 HTTPS 相关的知识，比如证书签发之类的。&lt;/p&gt;&#xA;&lt;p&gt;当然，我只是一个初学者，只能说个大概，解释一下服务器为了支持 HTTPS 访问，为什么需要配置证书。&lt;/p&gt;</description>
     </item>
     

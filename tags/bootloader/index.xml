@@ -11,9 +11,9 @@
     
     <item>
       <title>GD32与STM32的BootLoader与OTA</title>
-      <link>https://blog.oyuanzi.top/cn/posts/mcu-01-gd32-stm32-bootloader-ota/</link>
+      <link>https://blog.oyuanzi.top/cn/mcu-01-gd32-stm32-bootloader-ota/</link>
       <pubDate>Sat, 04 Apr 2026 13:06:14 +0800</pubDate>
-      <guid>https://blog.oyuanzi.top/cn/posts/mcu-01-gd32-stm32-bootloader-ota/</guid>
+      <guid>https://blog.oyuanzi.top/cn/mcu-01-gd32-stm32-bootloader-ota/</guid>
       <description>&lt;h2 id=&#34;前言&#34;&gt;前言&lt;/h2&gt;&#xA;&lt;p&gt;本文用于记录如何编写 GD32 与 STM32 的 BootLoader。&lt;/p&gt;&#xA;&lt;p&gt;为什么选择这两款？因为 STM32 可以说是资源最多的一款单片机了，而 GD32 作为其国产替代方案几乎完全兼容 STM32 的固件，两者可以放到一块来学习。&lt;/p&gt;</description>
     </item>
     

@@ -11,9 +11,9 @@
     
     <item>
       <title>如何愉快(?)地Debug程序</title>
-      <link>https://blog.oyuanzi.top/cn/posts/linux-01-debugging/</link>
+      <link>https://blog.oyuanzi.top/cn/linux-01-debugging/</link>
       <pubDate>Sun, 11 Jan 2026 18:52:26 +0800</pubDate>
-      <guid>https://blog.oyuanzi.top/cn/posts/linux-01-debugging/</guid>
+      <guid>https://blog.oyuanzi.top/cn/linux-01-debugging/</guid>
       <description>&lt;h2 id=&#34;前言&#34;&gt;前言&lt;/h2&gt;&#xA;&lt;p&gt;又一个新系列(&lt;del&gt;坑&lt;/del&gt;)开始了！这个系列我会发布一些自己学习Linux开发过程中写下的笔记。&lt;br&gt;&#xA;第一篇笔记便是如何愉快(?)的在Linux环境下进行Debug工作(以C语言举例)。&lt;br&gt;&#xA;使用的主要工具为 systemd-coredump、GDB。&lt;/p&gt;</description>
     </item>
     

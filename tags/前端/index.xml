@@ -11,9 +11,9 @@
     
     <item>
       <title>非前端工作者对于HTML、CSS、JavaScript的吐槽</title>
-      <link>https://blog.oyuanzi.top/cn/posts/frontend-outsider-rant/</link>
+      <link>https://blog.oyuanzi.top/cn/frontend-outsider-rant/</link>
       <pubDate>Sun, 28 Dec 2025 18:25:03 +0800</pubDate>
-      <guid>https://blog.oyuanzi.top/cn/posts/frontend-outsider-rant/</guid>
+      <guid>https://blog.oyuanzi.top/cn/frontend-outsider-rant/</guid>
       <description>&lt;h2 id=&#34;事情的缘由&#34;&gt;事情的缘由&lt;/h2&gt;&#xA;&lt;p&gt;学习了ESP32的HTTP服务器示例之后，感觉这玩意挺好玩的，于是&lt;del&gt;没事找事地&lt;/del&gt;看了下前端的课程。&lt;/p&gt;&#xA;&lt;h2 id=&#34;对前端基础工具的理解&#34;&gt;对前端基础工具的理解&lt;/h2&gt;&#xA;&lt;p&gt;作为一个初学者(学习没一两天)，而且不打算以前端为主要工作方向的在校生，对于这方面肯定不专业，只略微的了解过HTML、CSS 和 JavaScript，以下为我当前的，个人的看法。😖&lt;/p&gt;</description>
     </item>
     

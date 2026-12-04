@@ -11,9 +11,9 @@
     
     <item>
       <title>VitePress 快速入门</title>
-      <link>https://blog.oyuanzi.top/cn/posts/vitepress-01-getting-started/</link>
+      <link>https://blog.oyuanzi.top/cn/vitepress-01-getting-started/</link>
       <pubDate>Wed, 19 Aug 2026 14:36:21 +0800</pubDate>
-      <guid>https://blog.oyuanzi.top/cn/posts/vitepress-01-getting-started/</guid>
+      <guid>https://blog.oyuanzi.top/cn/vitepress-01-getting-started/</guid>
       <description>&lt;h2 id=&#34;前言&#34;&gt;前言&lt;/h2&gt;&#xA;&lt;p&gt;最近整理之前的个人项目，比如 &lt;a href=&#34;https://github.com/DSJZS/yuan-rtos&#34;&gt;yuan-rtos&lt;/a&gt; 等，打算给他们写一些文档，详细描述它们有什么功能以及我是怎么实现的。&lt;/p&gt;&#xA;&lt;p&gt;但是我觉得直接写一堆 Markdown 甩仓库里很难看，于是就开始找有没有什么比较好用的技术文档框架，最后找到了 VitePress。&lt;/p&gt;</description>
     </item>
     

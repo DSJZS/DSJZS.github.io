@@ -11,145 +11,145 @@
     
     <item>
       <title>通过 frp 的端口转发功能实现内网穿透</title>
-      <link>https://blog.oyuanzi.top/cn/posts/frp-port-forwarding-intranet-access/</link>
+      <link>https://blog.oyuanzi.top/cn/frp-port-forwarding-intranet-access/</link>
       <pubDate>Wed, 02 Dec 2026 22:33:51 +0800</pubDate>
-      <guid>https://blog.oyuanzi.top/cn/posts/frp-port-forwarding-intranet-access/</guid>
-      <description>&lt;h2 id=&#34;前言&#34;&gt;前言&lt;/h2&gt;&#xA;&lt;p&gt;在《&lt;a href=&#34;https://blog.oyuanzi.top/cn/posts/ssh-port-forwarding-intranet-access/&#34;&gt;通过 SSH 端口转发实现内网穿透&lt;/a&gt;》一文中我也说到，本来我是想直接学 frp 的，结果半路去学了用 SSH 实现内网穿透。&lt;/p&gt;&#xA;&lt;p&gt;不过，后来和好朋友们一起联机玩游戏时，发现还是得用 frp 之类的软件。SSH 用来接入 shell 控制设备还行，用来玩游戏就有点不稳定。&lt;/p&gt;</description>
+      <guid>https://blog.oyuanzi.top/cn/frp-port-forwarding-intranet-access/</guid>
+      <description>&lt;h2 id=&#34;前言&#34;&gt;前言&lt;/h2&gt;&#xA;&lt;p&gt;在《&lt;a href=&#34;https://blog.oyuanzi.top/cn/ssh-port-forwarding-intranet-access/&#34;&gt;通过 SSH 端口转发实现内网穿透&lt;/a&gt;》一文中我也说到，本来我是想直接学 frp 的，结果半路去学了用 SSH 实现内网穿透。&lt;/p&gt;&#xA;&lt;p&gt;不过，后来和好朋友们一起联机玩游戏时，发现还是得用 frp 之类的软件。SSH 用来接入 shell 控制设备还行，用来玩游戏就有点不稳定。&lt;/p&gt;</description>
     </item>
     
     <item>
       <title>通过 SSH 的端口转发功能实现内网穿透</title>
-      <link>https://blog.oyuanzi.top/cn/posts/ssh-port-forwarding-intranet-access/</link>
+      <link>https://blog.oyuanzi.top/cn/ssh-port-forwarding-intranet-access/</link>
       <pubDate>Tue, 01 Dec 2026 21:35:47 +0800</pubDate>
-      <guid>https://blog.oyuanzi.top/cn/posts/ssh-port-forwarding-intranet-access/</guid>
+      <guid>https://blog.oyuanzi.top/cn/ssh-port-forwarding-intranet-access/</guid>
       <description>&lt;h2 id=&#34;前言&#34;&gt;前言&lt;/h2&gt;&#xA;&lt;p&gt;首先感谢&lt;a href=&#34;https://space.bilibili.com/438380205&#34;&gt;跳动红宝石&lt;/a&gt;提供的方案。本文用到的图片和方法都来自这位 Up 主的视频。&lt;/p&gt;&#xA;&lt;p&gt;实习或工作时，我们可能会遇到下图这样的网络场景。图中的 &lt;code&gt;home&lt;/code&gt; 和 &lt;code&gt;work&lt;/code&gt; 是 Windows 电脑，实际也可能是 Linux 电脑。&lt;/p&gt;&#xA;&lt;p&gt;&lt;img class=&#34;markdown-image&#34; src=&#34;./%e6%89%93%e5%b7%a5%e4%ba%ba%e5%b8%b8%e8%a7%81%e7%9a%84%e7%bd%91%e7%bb%9c%e5%9c%ba%e6%99%af.jpg&#34; alt=&#34;一个常见的网络场景&#34; loading=&#34;lazy&#34; decoding=&#34;async&#34;&gt;&lt;span class=&#34;image-caption&#34; hidden&gt;一个常见的网络场景&lt;/span&gt;&lt;/p&gt;</description>
     </item>
     
     <item>
       <title>云服务器端口访问超时排查</title>
-      <link>https://blog.oyuanzi.top/cn/posts/server-port-timeout/</link>
+      <link>https://blog.oyuanzi.top/cn/server-port-timeout/</link>
       <pubDate>Mon, 30 Nov 2026 12:41:12 +0800</pubDate>
-      <guid>https://blog.oyuanzi.top/cn/posts/server-port-timeout/</guid>
+      <guid>https://blog.oyuanzi.top/cn/server-port-timeout/</guid>
       <description>&lt;h2 id=&#34;前言&#34;&gt;前言&lt;/h2&gt;&#xA;&lt;p&gt;最近测试服务器上部署的软件时，怎么也 Ping 不通。由于是第一次配置服务器，很多地方不太了解，为了解决这个问题花了不少时间，这里记录一下。&lt;/p&gt;&#xA;&lt;h2 id=&#34;场景&#34;&gt;场景&lt;/h2&gt;&#xA;&lt;p&gt;最近想在服务器上用 Docker 部署一个 counter 容器，用于网站的各种计数功能。&lt;/p&gt;</description>
     </item>
     
     <item>
       <title>云服务器的购买与简单配置</title>
-      <link>https://blog.oyuanzi.top/cn/posts/cloud-server-01-setup/</link>
+      <link>https://blog.oyuanzi.top/cn/cloud-server-01-setup/</link>
       <pubDate>Sun, 16 Aug 2026 19:08:06 +0800</pubDate>
-      <guid>https://blog.oyuanzi.top/cn/posts/cloud-server-01-setup/</guid>
+      <guid>https://blog.oyuanzi.top/cn/cloud-server-01-setup/</guid>
       <description>&lt;h2 id=&#34;前言&#34;&gt;前言&lt;/h2&gt;&#xA;&lt;p&gt;今天尝试着购买了一个云服务器并实际操作了一下，算是初步配置好了服务器。这里写一篇文章，记录一下我购买与配置的过程。&lt;/p&gt;&#xA;&lt;h2 id=&#34;购买&#34;&gt;购买&lt;/h2&gt;&#xA;&lt;p&gt;购买服务器首先就是要货比三家。国内主流的云服务器提供商有阿里云、腾讯云、华为云、百度智能云和京东云等，最后我选择了阿里云。要说理由，我其实也说不出来啥，也是看了很多的推荐，照着选而已。&lt;/p&gt;</description>
     </item>
     
     <item>
       <title>如何阅读设备树绑定文档</title>
-      <link>https://blog.oyuanzi.top/cn/posts/linux-10-device-tree-bindings/</link>
+      <link>https://blog.oyuanzi.top/cn/linux-10-device-tree-bindings/</link>
       <pubDate>Mon, 30 Mar 2026 12:23:24 +0800</pubDate>
-      <guid>https://blog.oyuanzi.top/cn/posts/linux-10-device-tree-bindings/</guid>
+      <guid>https://blog.oyuanzi.top/cn/linux-10-device-tree-bindings/</guid>
       <description>&lt;h2 id=&#34;前言&#34;&gt;前言&lt;/h2&gt;&#xA;&lt;p&gt;前几月学了设备树，期间一直听说有绑定文档这个东西，但是一直没看，最近有时间学习了一下如何阅读绑定文档。&lt;/p&gt;&#xA;&lt;h2 id=&#34;示例文档的来源&#34;&gt;示例文档的来源&lt;/h2&gt;&#xA;&lt;p&gt;本篇文章对照着下面这篇文章进行解读。来源为 &lt;a href=&#34;https://github.com/nxp-imx/linux-imx/tree/lf-6.12.y&#34;&gt;nxp-imx/linux-imx:if-6.12-y&lt;/a&gt; 仓库的 &lt;code&gt;Documentation/devicetree/bindings/net/can/fsl,flexcan.yaml&lt;/code&gt;。此文档描述了 FlexCAN(CAN控制器外设) 节点下的相关属性信息。&lt;/p&gt;</description>
     </item>
     
     <item>
       <title>网络工具的交叉编译与移植</title>
-      <link>https://blog.oyuanzi.top/cn/posts/wifi-03-cross-compiling-network-tools/</link>
+      <link>https://blog.oyuanzi.top/cn/wifi-03-cross-compiling-network-tools/</link>
       <pubDate>Mon, 23 Mar 2026 18:24:06 +0800</pubDate>
-      <guid>https://blog.oyuanzi.top/cn/posts/wifi-03-cross-compiling-network-tools/</guid>
+      <guid>https://blog.oyuanzi.top/cn/wifi-03-cross-compiling-network-tools/</guid>
       <description>&lt;h2 id=&#34;前言&#34;&gt;前言&lt;/h2&gt;&#xA;&lt;p&gt;学习Linux驱动的途中不可避免的要使用网络工具，但是目前热门的Linux驱动教程，比如正点原子的，还在使用 iwlist 等老旧工具，于是写下这篇文章记录如何移植一些基础且较新(这里的新是相比于 iwlist 等工具)的网络工具。&lt;/p&gt;</description>
     </item>
     
     <item>
       <title>构建嵌入式Linux系统</title>
-      <link>https://blog.oyuanzi.top/cn/posts/linux-09-embedded-linux-build/</link>
+      <link>https://blog.oyuanzi.top/cn/linux-09-embedded-linux-build/</link>
       <pubDate>Mon, 23 Mar 2026 17:03:06 +0800</pubDate>
-      <guid>https://blog.oyuanzi.top/cn/posts/linux-09-embedded-linux-build/</guid>
+      <guid>https://blog.oyuanzi.top/cn/linux-09-embedded-linux-build/</guid>
       <description>&lt;h2 id=&#34;前言&#34;&gt;前言&lt;/h2&gt;&#xA;&lt;p&gt;之前刚开始学习Linux驱动照着教程手动构建嵌入式Linux系统时，发现了很多教程里使用的U-Boot、Linux Kernel、BusyBox 过于老旧，比如正点原子的Linux驱动教程。这导致很多软件难以支持，无法利用很多新特性，于是&lt;del&gt;头铁&lt;/del&gt;脱离这些老旧的教程，去网上寻找较新的教程进行手动构建。在这个过程中我收获很多，但也发现手动构建已经是&amp;quot;&lt;strong&gt;非物质文化遗产&lt;/strong&gt;&amp;ldquo;了，如今有更方便快速的方法对Linux系统进行构建，于是在了解更先进的方法后趁热打铁写下了这篇文章。&lt;/p&gt;</description>
     </item>
     
     <item>
       <title>Linux 驱动的分离与分层思想</title>
-      <link>https://blog.oyuanzi.top/cn/posts/linux-08-driver-separation-and-layers/</link>
+      <link>https://blog.oyuanzi.top/cn/linux-08-driver-separation-and-layers/</link>
       <pubDate>Sun, 22 Mar 2026 20:37:11 +0800</pubDate>
-      <guid>https://blog.oyuanzi.top/cn/posts/linux-08-driver-separation-and-layers/</guid>
+      <guid>https://blog.oyuanzi.top/cn/linux-08-driver-separation-and-layers/</guid>
       <description>&lt;h2 id=&#34;前言&#34;&gt;前言&lt;/h2&gt;&#xA;&lt;p&gt;上一篇笔记简单记录了设备树的基本用法，而这一篇笔记则更进一步，尝试从整体上梳理 Linux 驱动框架的设计思路，以及设备树在其中所扮演的角色。&lt;/p&gt;&#xA;&lt;p&gt;在初学 Linux 驱动时，很多知识点看起来是零散的：总线、设备、驱动、设备树、子系统、probe、remove……这些概念彼此交织，很容易让人只记住接口，却不清楚它们为什么会被设计成现在这个样子。实际上，这些机制背后都围绕着几个很重要的目标，例如降低耦合、提高复用性，以及将程序逻辑与硬件描述分离。&lt;/p&gt;</description>
     </item>
     
     <item>
       <title>设备树基础语法</title>
-      <link>https://blog.oyuanzi.top/cn/posts/linux-07-device-tree-syntax/</link>
+      <link>https://blog.oyuanzi.top/cn/linux-07-device-tree-syntax/</link>
       <pubDate>Sat, 21 Mar 2026 23:07:12 +0800</pubDate>
-      <guid>https://blog.oyuanzi.top/cn/posts/linux-07-device-tree-syntax/</guid>
+      <guid>https://blog.oyuanzi.top/cn/linux-07-device-tree-syntax/</guid>
       <description>&lt;h2 id=&#34;前言&#34;&gt;前言&lt;/h2&gt;&#xA;&lt;p&gt;学习Linux驱动，掌握使用设备树描述硬件资源的信息是一项基本功，十分重要。&lt;br&gt;&#xA;本人经过近几个月零零散散学习，大量使用以及阅读手册后，有了些许感悟，于是趁热打铁做个总结。&lt;/p&gt;</description>
     </item>
     
     <item>
       <title>常见的设备接口与总线</title>
-      <link>https://blog.oyuanzi.top/cn/posts/linux-06-device-interfaces-and-buses/</link>
+      <link>https://blog.oyuanzi.top/cn/linux-06-device-interfaces-and-buses/</link>
       <pubDate>Sat, 21 Mar 2026 23:06:14 +0800</pubDate>
-      <guid>https://blog.oyuanzi.top/cn/posts/linux-06-device-interfaces-and-buses/</guid>
+      <guid>https://blog.oyuanzi.top/cn/linux-06-device-interfaces-and-buses/</guid>
       <description>&lt;h2 id=&#34;前言&#34;&gt;前言&lt;/h2&gt;&#xA;&lt;p&gt;最近学习Linux驱动，回想起这几年打各种比赛，做各种项目，用到了一堆接口与通信协议，乱七八糟的说多也不多，说少也不少，总之这里做一下总结。&lt;/p&gt;</description>
     </item>
     
     <item>
       <title>I/O多路复用技术与信号驱动</title>
-      <link>https://blog.oyuanzi.top/cn/posts/linux-05-io-multiplexing-signals/</link>
+      <link>https://blog.oyuanzi.top/cn/linux-05-io-multiplexing-signals/</link>
       <pubDate>Tue, 17 Mar 2026 20:01:28 +0800</pubDate>
-      <guid>https://blog.oyuanzi.top/cn/posts/linux-05-io-multiplexing-signals/</guid>
+      <guid>https://blog.oyuanzi.top/cn/linux-05-io-multiplexing-signals/</guid>
       <description>&lt;h2 id=&#34;i-o多路复用&#34;&gt;I/O多路复用&lt;/h2&gt;&#xA;&lt;h3 id=&#34;介绍&#34;&gt;介绍&lt;/h3&gt;&#xA;&lt;p&gt;&lt;strong&gt;I/O 多路复用允许我们同时检查多个文件描述符，看其中任意一个是否可执行 I/O 操作&lt;/strong&gt;。其常用于并发编程。&lt;/p&gt;&#xA;&lt;p&gt;常用的 I/O 多路复用操作有以下三种：&lt;/p&gt;&#xA;&lt;ul&gt;&#xA;&lt;li&gt;select：早期的 I/O 多路复用&lt;/li&gt;&#xA;&lt;li&gt;poll：对 select 的改进版&lt;/li&gt;&#xA;&lt;li&gt;epoll：Linux 环境独有的，适合大规模并发的 I/O 多路复用机制&lt;/li&gt;&#xA;&lt;/ul&gt;&#xA;&lt;blockquote&gt;&#xA;&lt;p&gt;本人认为，小项目默认使用 poll，而在搭建于 Linux 系统的高并发的网络环境下，则推荐使用 epoll。&lt;/p&gt;</description>
     </item>
     
     <item>
       <title>如何愉快(?)地交叉编译</title>
-      <link>https://blog.oyuanzi.top/cn/posts/linux-04-cross-compiling/</link>
+      <link>https://blog.oyuanzi.top/cn/linux-04-cross-compiling/</link>
       <pubDate>Tue, 03 Mar 2026 13:32:00 +0800</pubDate>
-      <guid>https://blog.oyuanzi.top/cn/posts/linux-04-cross-compiling/</guid>
+      <guid>https://blog.oyuanzi.top/cn/linux-04-cross-compiling/</guid>
       <description>&lt;h2 id=&#34;前言&#34;&gt;前言&lt;/h2&gt;&#xA;&lt;p&gt;随着不断地学习（&lt;del&gt;败家&lt;/del&gt;），现在我手里积攒了许多不同体系结构的设备，比如 x86_64、ARM、aarch64 等等，也是花了我不少的钱💸。&lt;/p&gt;&#xA;&lt;p&gt;平常我主要是在自己的 x86_64 电脑上写 C/C++ 代码，然后进行编译和测试，测试没问题之后，便会将程序下载到其它架构的机器上。但C/C++是&amp;quot;一次编写处处编译&amp;quot;的语言，不同架构的机器要对用对应架构的编译工具链来完成编译，如果你用系统自带的 &lt;code&gt;gcc&lt;/code&gt; 编译你的代码，那么大概率编译出来的程序只能在当前架构的机器上运行(对我来说就是x86_64)。&lt;/p&gt;</description>
     </item>
     
     <item>
       <title>如何愉快(?)地使用Makefile</title>
-      <link>https://blog.oyuanzi.top/cn/posts/linux-03-makefile/</link>
+      <link>https://blog.oyuanzi.top/cn/linux-03-makefile/</link>
       <pubDate>Thu, 19 Feb 2026 11:41:51 +0800</pubDate>
-      <guid>https://blog.oyuanzi.top/cn/posts/linux-03-makefile/</guid>
+      <guid>https://blog.oyuanzi.top/cn/linux-03-makefile/</guid>
       <description>&lt;h2 id=&#34;前言&#34;&gt;前言&lt;/h2&gt;&#xA;&lt;p&gt;本来打算在这个文章里写的，但是拖更了好久，打算不在 Linux 开发系列里完成这篇文章，而是开一个单独的 Makefile 系列。&lt;/p&gt;&#xA;&lt;p&gt;由于这个文章已经占了一个 Linux 开发系列的序号，所以不删除了，留一个跳转链接好了。&lt;/p&gt;</description>
     </item>
     
     <item>
       <title>如何愉快(?)地使用Debian系包管理工具</title>
-      <link>https://blog.oyuanzi.top/cn/posts/linux-02-debian-package-manager/</link>
+      <link>https://blog.oyuanzi.top/cn/linux-02-debian-package-manager/</link>
       <pubDate>Tue, 17 Feb 2026 14:04:55 +0800</pubDate>
-      <guid>https://blog.oyuanzi.top/cn/posts/linux-02-debian-package-manager/</guid>
+      <guid>https://blog.oyuanzi.top/cn/linux-02-debian-package-manager/</guid>
       <description>&lt;h2 id=&#34;前言&#34;&gt;前言&lt;/h2&gt;&#xA;&lt;p&gt;This blog does have Super Cow Powers.&lt;br&gt;&#xA;本文会简略地介绍以下内容：&lt;/p&gt;&#xA;&lt;ul&gt;&#xA;&lt;li&gt;&lt;a href=&#34;#deb&#34;&gt;.deb 软件包&lt;/a&gt;&lt;/li&gt;&#xA;&lt;li&gt;&lt;a href=&#34;#dpkg&#34;&gt;dpkg&lt;/a&gt;&lt;/li&gt;&#xA;&lt;li&gt;&lt;a href=&#34;#dpkg-deb&#34;&gt;dpkg-deb&lt;/a&gt;&lt;/li&gt;&#xA;&lt;li&gt;&lt;a href=&#34;#dpkg-query&#34;&gt;dpkg-query&lt;/a&gt;&lt;/li&gt;&#xA;&lt;li&gt;&lt;a href=&#34;#apt&#34;&gt;apt&lt;/a&gt;&lt;/li&gt;&#xA;&lt;li&gt;&lt;a href=&#34;#aptitude&#34;&gt;aptitude&lt;/a&gt;&lt;/li&gt;&#xA;&lt;/ul&gt;&#xA;&lt;p&gt;如果想了解详细的内容，请自行阅读对应的资料。&lt;/p&gt;&#xA;&lt;h2 id=&#34;deb&#34;&gt;.deb&lt;/h2&gt;&#xA;&lt;p&gt;.deb 是 Debian 及其衍生系统(如Ubuntu)的软件包格式，&lt;strong&gt;本质上是一个 ar 归档文件，包含软件的二进制文件、配置文件、依赖信息等&lt;/strong&gt;。&lt;br&gt;&#xA;通过 &lt;code&gt;ar&lt;/code&gt; 命令可以查看其内部结构( code.deb 的获取方式见&lt;a href=&#34;#%E6%BC%94%E7%A4%BA%E7%94%A8%E7%9A%84-deb-%E5%8C%85&#34;&gt;备注&lt;/a&gt; )：&lt;/p&gt;</description>
     </item>
     
     <item>
       <title>如何愉快(?)地Debug程序</title>
-      <link>https://blog.oyuanzi.top/cn/posts/linux-01-debugging/</link>
+      <link>https://blog.oyuanzi.top/cn/linux-01-debugging/</link>
       <pubDate>Sun, 11 Jan 2026 18:52:26 +0800</pubDate>
-      <guid>https://blog.oyuanzi.top/cn/posts/linux-01-debugging/</guid>
+      <guid>https://blog.oyuanzi.top/cn/linux-01-debugging/</guid>
       <description>&lt;h2 id=&#34;前言&#34;&gt;前言&lt;/h2&gt;&#xA;&lt;p&gt;又一个新系列(&lt;del&gt;坑&lt;/del&gt;)开始了！这个系列我会发布一些自己学习Linux开发过程中写下的笔记。&lt;br&gt;&#xA;第一篇笔记便是如何愉快(?)的在Linux环境下进行Debug工作(以C语言举例)。&lt;br&gt;&#xA;使用的主要工具为 systemd-coredump、GDB。&lt;/p&gt;</description>
     </item>
     
     <item>
       <title>Linux无线网络STA模式配置</title>
-      <link>https://blog.oyuanzi.top/cn/posts/wifi-02-linux-sta-setup/</link>
+      <link>https://blog.oyuanzi.top/cn/wifi-02-linux-sta-setup/</link>
       <pubDate>Wed, 07 Jan 2026 22:00:03 +0800</pubDate>
-      <guid>https://blog.oyuanzi.top/cn/posts/wifi-02-linux-sta-setup/</guid>
+      <guid>https://blog.oyuanzi.top/cn/wifi-02-linux-sta-setup/</guid>
       <description>&lt;h2 id=&#34;简介&#34;&gt;简介&lt;/h2&gt;&#xA;&lt;p&gt;这是 Wi-Fi 网络系列的第二篇，本篇介绍了如何利用常见的网络工具配置无线网络，连接上网络进行🏄活动。&lt;/p&gt;&#xA;&lt;h2 id=&#34;观前需知&#34;&gt;观前需知&lt;/h2&gt;&#xA;&lt;p&gt;① 本文演示设备安装的系统为 Ubuntu Server，具体如下。&lt;/p&gt;</description>
     </item>
     
     <item>
       <title>抓包ARP协议</title>
-      <link>https://blog.oyuanzi.top/cn/posts/wifi-01-arp-packet-capture/</link>
+      <link>https://blog.oyuanzi.top/cn/wifi-01-arp-packet-capture/</link>
       <pubDate>Mon, 05 Jan 2026 18:16:41 +0800</pubDate>
-      <guid>https://blog.oyuanzi.top/cn/posts/wifi-01-arp-packet-capture/</guid>
+      <guid>https://blog.oyuanzi.top/cn/wifi-01-arp-packet-capture/</guid>
       <description>&lt;h2 id=&#34;简介&#34;&gt;简介&lt;/h2&gt;&#xA;&lt;p&gt;这是 Wi-Fi 网络系列的第一篇，简单地设计一个 ARP 协议抓包实验，并对结果进行分析。&lt;br&gt;&#xA;适合了解了ARP协议的人观看🤓。&lt;/p&gt;&#xA;&lt;h2 id=&#34;arp协议简介&#34;&gt;ARP协议简介&lt;/h2&gt;&#xA;&lt;h3 id=&#34;功能介绍&#34;&gt;功能介绍&lt;/h3&gt;&#xA;&lt;p&gt;ARP的中文名称为地址解析协议。对于TCP/IP网络，ARP协议提供了一种建立某个主机接口IPv4地址与其MAC地址之间映射的方法（换句话说，&lt;strong&gt;可以通过某个主机的IPv4地址找到它的MAC地址&lt;/strong&gt;）。&lt;br&gt;&#xA;之所以强调IPv4地址，是因为&lt;strong&gt;ARP仅用于IPv4&lt;/strong&gt;，IPv6使用邻居发现协议。&lt;br&gt;&#xA;与之相反的协议为RARP，不过其几乎已经不再被使用。&lt;/p&gt;</description>
     </item>
     
     <item>
       <title>编写了一个用户快速创建Hugo博客的脚本</title>
-      <link>https://blog.oyuanzi.top/cn/posts/hugo-blog-creation-script/</link>
+      <link>https://blog.oyuanzi.top/cn/hugo-blog-creation-script/</link>
       <pubDate>Wed, 24 Dec 2025 19:46:26 +0800</pubDate>
-      <guid>https://blog.oyuanzi.top/cn/posts/hugo-blog-creation-script/</guid>
+      <guid>https://blog.oyuanzi.top/cn/hugo-blog-creation-script/</guid>
       <description>&lt;h2 id=&#34;脚本介绍&#34;&gt;脚本介绍&lt;/h2&gt;&#xA;&lt;p&gt;今天创建第一个博客(Hello World)之后，发现部署一个新的博客需要执行诸多繁杂的命令，作为一个Linux用户，肯定是不能忍受的，必须要实现一个简化工具，于是就&lt;del&gt;没事找事&lt;/del&gt;花了一点事件编写了一个 bash shell 脚本文件，用于帮助我管理Hugo框架下的博客。&lt;/p&gt;</description>
     </item>
     

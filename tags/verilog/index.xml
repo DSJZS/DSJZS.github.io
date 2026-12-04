@@ -11,17 +11,17 @@
     
     <item>
       <title>Verilog 常见电路实现</title>
-      <link>https://blog.oyuanzi.top/cn/posts/hdl-02-verilog-circuits/</link>
+      <link>https://blog.oyuanzi.top/cn/hdl-02-verilog-circuits/</link>
       <pubDate>Sat, 25 Apr 2026 12:00:00 +0800</pubDate>
-      <guid>https://blog.oyuanzi.top/cn/posts/hdl-02-verilog-circuits/</guid>
+      <guid>https://blog.oyuanzi.top/cn/hdl-02-verilog-circuits/</guid>
       <description>&lt;h2 id=&#34;前言&#34;&gt;前言&lt;/h2&gt;&#xA;&lt;p&gt;这篇不再整理 Verilog 语法本身，而是总结一些在 HDLBits 里反复出现、也比较有代表性的电路实现套路。&lt;/p&gt;&#xA;&lt;p&gt;目标不是把题目抄一遍，而是记住这些问题通常该怎么拆、代码一般长什么样、哪些地方最容易犯错。以后如果再碰到类似题型，应该能更快想到做法。&lt;/p&gt;</description>
     </item>
     
     <item>
       <title>Verilog 入门</title>
-      <link>https://blog.oyuanzi.top/cn/posts/hdl-01-verilog-introduction/</link>
+      <link>https://blog.oyuanzi.top/cn/hdl-01-verilog-introduction/</link>
       <pubDate>Thu, 23 Apr 2026 17:47:27 +0800</pubDate>
-      <guid>https://blog.oyuanzi.top/cn/posts/hdl-01-verilog-introduction/</guid>
+      <guid>https://blog.oyuanzi.top/cn/hdl-01-verilog-introduction/</guid>
       <description>&lt;h2 id=&#34;前言&#34;&gt;前言&lt;/h2&gt;&#xA;&lt;p&gt;最近开始学习 Verilog 了。刚开始看的时候会觉得它和 C 语言有点像，但写了一些练习后发现，这种像主要停留在语法表面：C 更像是在描述“程序如何一步一步执行”，&lt;strong&gt;Verilog 更像是在描述“一张电路如何连接、何时更新”&lt;/strong&gt;。&lt;/p&gt;</description>
     </item>
     

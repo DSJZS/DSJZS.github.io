@@ -11,10 +11,10 @@
     
     <item>
       <title>Codex 常用功能指南</title>
-      <link>https://blog.oyuanzi.top/cn/posts/ai-coding-03-codex-guide/</link>
+      <link>https://blog.oyuanzi.top/cn/ai-coding-03-codex-guide/</link>
       <pubDate>Mon, 13 Jul 2026 10:39:31 +0800</pubDate>
-      <guid>https://blog.oyuanzi.top/cn/posts/ai-coding-03-codex-guide/</guid>
-      <description>&lt;h2 id=&#34;前言&#34;&gt;前言&lt;/h2&gt;&#xA;&lt;p&gt;之前的&lt;a href=&#34;https://blog.oyuanzi.top/cn/posts/ai-coding-02-agentic-engineering/&#34;&gt;Agentic Engineering&lt;/a&gt;博客提到了 Subagent 等技术。&lt;/p&gt;&#xA;&lt;p&gt;这篇博客主要讲这些 AI Agent 的一些常用功能该怎么用。因为我主要用 Codex，而且主要用的是 IDE 插件和 CLI，所以这篇文章的实际操作内容也会以 Codex CLI 和 Codex IDE 插件为主。&lt;/p&gt;</description>
+      <guid>https://blog.oyuanzi.top/cn/ai-coding-03-codex-guide/</guid>
+      <description>&lt;h2 id=&#34;前言&#34;&gt;前言&lt;/h2&gt;&#xA;&lt;p&gt;之前的&lt;a href=&#34;https://blog.oyuanzi.top/cn/ai-coding-02-agentic-engineering/&#34;&gt;Agentic Engineering&lt;/a&gt;博客提到了 Subagent 等技术。&lt;/p&gt;&#xA;&lt;p&gt;这篇博客主要讲这些 AI Agent 的一些常用功能该怎么用。因为我主要用 Codex，而且主要用的是 IDE 插件和 CLI，所以这篇文章的实际操作内容也会以 Codex CLI 和 Codex IDE 插件为主。&lt;/p&gt;</description>
     </item>
     
   </channel>

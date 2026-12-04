@@ -1,0 +1,216 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    
+    
+    <title>利用 AI 辅助写作 - Yuan&#39;s Blog</title>
+    <meta property="og:title" content="利用 AI 辅助写作 - Yuan&#39;s Blog">
+    
+    
+      
+      <meta name="description" content="刚过去的 7 月，我发了不少文章。大部分内容仍然是我自己用键盘敲出来的，少数已经开始让 AI 参与编辑和整理。我也是在这个过程中才发现，写一篇博客，最耗时的部分有时候反而不是技术内容。
+[&amp;hellip;] 比如一篇介绍 FFmpeg 的文章，我查博客、官方手册和文档，处理技术内容可能只需要半天。可是，改标点、修语病、整理标题和排版，反而可能还要花一天，甚至两天。发布以后，又要不断维护。我的语文成 &amp;hellip;">
+      
+    
+
+    
+
+    
+
+    
+    <link rel="stylesheet" href="/css/style.css">
+    
+    <link rel="stylesheet" href="/css/fonts.css">
+    
+    <link rel="stylesheet" href="/css/custom.css">
+    
+    <link rel="icon" href="/img/favicon.ico">
+<link rel="stylesheet" href="https://indestructibletype.com/fonts/Jost.css">
+<script defer src="https://analytics.oyuanzi.top/script.js" data-website-id="364ed111-af19-45fb-ac57-b07decce7575" data-domains="blog.oyuanzi.top"></script>
+
+  </head>
+
+  
+  
+  
+  <body class="single cn">
+    <div class="crop-h"></div><div class="crop-v"></div><div class="crop-c"></div>
+    <nav class="nav-top small">
+    <div class="logo">
+    
+      
+      
+      <a href="/">
+      
+      <img src="/img/avatar.png" alt="Yuan&#39;s Blog" />
+      
+      </a>
+    
+    </div>
+    <div class="menu"><span><a href="/">首页</a></span><span><a href="/cn/about/">关于</a></span><span><a href="/cn/series/">系列</a></span><span class="active"><a href="/cn/tech/" aria-current="location">技术</a></span><span><a href="/cn/essays/">随笔</a></span><details class="menu-dropdown ">
+        <summary>吃喝玩乐</summary>
+        <div class="menu-dropdown-links"><a href="/cn/food/">美食</a><a href="/cn/drinks/">饮品</a><a href="/cn/games/">游戏</a></div>
+      </details><span><a href="/cn/">归档</a></span><span class="optional"><a href="/en/about/">EN</a></span>
+    </div>
+    </nav>
+
+
+
+
+<div class="article-meta">
+<h1 class="title">利用 AI 辅助写作</h1>
+
+
+<h3 class="meta-line post-meta-line">
+  <span>
+  
+
+
+
+
+
+
+<span class="author">成元</span>
+<span class="meta-sep"> / </span>
+<span class="date">2026-08-09</span><span class="meta-sep"> / </span>
+<span class="word-count">约 2045 字</span>
+<span class="meta-sep"> / </span>
+<span class="reading-time">预计阅读 5 分钟</span>
+<span class="meta-sep"> / </span>
+<span class="page-views"><span data-moe-page-views>—</span> 次浏览</span>
+
+
+  </span>
+  <span class="term"><span>&lt; </span><a href="/categories/%E6%8A%80%E6%9C%AF/" class="term-cat">技术</a><span> &gt;</span><span class="term-sep"> • </span><span>[ </span><a href="/tags/blog/" class="term-tag">Blog</a><span> ]</span></span>
+</h3>
+
+</div>
+
+<div class="main">
+
+
+
+
+
+<nav id="TableOfContents">
+  <ul>
+    <li><a href="#前言"><span class="toc-link-label">前言</span></a></li>
+    <li><a href="#ai-参与后还算自己写吗"><span class="toc-link-label">AI 参与后还算自己写吗</span></a></li>
+    <li><a href="#ai-适合接手哪些环节"><span class="toc-link-label">AI 适合接手哪些环节</span></a>
+      <ul>
+        <li><a href="#让-ai-帮忙收集资料"><span class="toc-link-label">让 AI 帮忙收集资料</span></a></li>
+        <li><a href="#用语音输入代替打字"><span class="toc-link-label">用语音输入代替打字</span></a></li>
+        <li><a href="#把整理和审核交给-ai"><span class="toc-link-label">把整理和审核交给 AI</span></a></li>
+      </ul>
+    </li>
+    <li><a href="#总结"><span class="toc-link-label">总结</span></a></li>
+    <li><a href="#参考资料"><span class="toc-link-label">参考资料</span></a></li>
+  </ul>
+</nav>
+
+
+<h2 id="前言">前言</h2>
+<p>刚过去的 7 月，我发了不少文章。大部分内容仍然是我自己用键盘敲出来的，少数已经开始让 AI 参与编辑和整理。我也是在这个过程中才发现，写一篇博客，最耗时的部分有时候反而不是技术内容。</p>
+<p>比如一篇介绍 FFmpeg 的文章，我查博客、官方手册和文档，处理技术内容可能只需要半天。可是，改标点、修语病、整理标题和排版，反而可能还要花一天，甚至两天。发布以后，又要不断维护。我的语文成绩一直不太好，再加上以前这些事情全得自己手动处理，所以我写博客一直比较慢。</p>
+<p>最近我在网上看了不少博客，想知道别人是怎么写文章的。我发现，不少博主都在用 AI 提高写作效率。语病、标点和排版可以让 AI 帮忙整理。一时不知道怎么组织语言，也可以先写出或说出大概内容，再让 AI 逐句整理，最后由自己审核。</p>
+<p>经过一段时间的学习和使用，我发现自己的写作效率确实提高了。原本可能要折腾一两天的事情，配合 AI 后，或许半天不到就能完成。</p>
+<h2 id="ai-参与后还算自己写吗">AI 参与后还算自己写吗</h2>
+<p>用 AI 写文章时，经常会遇到一个问题：这还算是你自己写的吗？这和用 AI 编程有点像。无论是 Vibe Coding，还是 Agentic Engineering，只要 AI 参与了，别人就可能问，作品究竟是不是你自己完成的。</p>
+<p>我觉得，只要文章写的还是自己的想法、经历和判断，AI 只是帮忙收集资料和整理语句，那么它仍然算自己的作品。</p>
+<p>如果只是让 AI 从网上搜集别人的文章，然后拼成一篇新文章，自己看都不看，也没有加入自己的想法和理解，甚至没有说明资料来源，那就不能算自己写的。这种做法和抄作业差不多，抄完以后，自己该是啥样还是啥样，没有任何进步，而且“老师”甚至懒得看你的作业。</p>
+<p>所以，关键不是文章有没有 AI 参与，而是里面还有没有你自己的理解与思考。</p>
+<h2 id="ai-适合接手哪些环节">AI 适合接手哪些环节</h2>
+<p>我目前想到的用法主要分成三部分：收集资料、提高输入效率，以及整理文章。</p>
+<h3 id="让-ai-帮忙收集资料">让 AI 帮忙收集资料</h3>
+<p>以前找资料，主要是用浏览器搜别人的博客、官方手册和文档，或者在终端使用 <code>man</code> 命令查资料。反正都是自己搜、自己找。现在，可以让具备联网搜索能力的 AI 帮忙查找资料、整理链接和生成摘要，找资料方便了不少。</p>
+<p>不过，AI 找到的资料，自己肯定还是要看。毕竟我们是在学东西，不是抄作业。尤其是技术文章，最好打开原始来源，优先阅读官方文档，不能只看 AI 的总结。</p>
+<p>现在是 AI 时代，学习一个库时，没必要再像以前“古法编程”那样，先把每个 API 都学一遍。先弄清它能做什么、有什么优劣、适合什么场景，以及怎么和其他库配合就够了。具体的 API 细节，真要用时再查文档或问 AI。不过，涉及关键逻辑、安全和性能的内容，自己还是得看懂和验证。</p>
+<h3 id="用语音输入代替打字">用语音输入代替打字</h3>
+<p>以前要表达自己的想法，我可能会先用键盘敲出大纲，再一点点润色。现在，我可以直接把想法说出来，再让 AI 整理。对我来说，说话的速度比打字快很多。语音输入带来的“啊”“呃”和其他口癖，也可以让 AI 在后续整理时帮我删掉。只要明确要求，AI 还可以保留一些口语化特征，避免文章整理完以后全是 AI 味。</p>
+<p>我感觉，这也能锻炼自己的表达能力。无论是以前在学校，还是最近实习时，我经常想表达一件事，可同学或同事却听不懂我在说什么。现在用语音“写”博客，正好可以练习怎么描述一个 Bug，怎么介绍一个功能。</p>
+<h3 id="把整理和审核交给-ai">把整理和审核交给 AI</h3>
+<p>我的中文一直不太好。写博客时，我感觉自己只会用逗号、句号、问号，顶多再加一个感叹号。而且就连逗号和句号，有时候也用不明白。一句话明明已经写完了，我却还在用逗号。现在，这些问题都可以先让 AI 帮忙处理。读起来不顺、看着别扭或者标点不对，都可以让 AI 逐句整理。</p>
+<p>如果有什么特殊需求，还可以写进 Skill 进行记录。比如明确哪些口语习惯要保留，哪些需要删掉。此外还可以使用 Subagents 检查事实、文风、Markdown 和 Front Matter 加快整理文章的效率。</p>
+<p>不过，AI 审核的结果也不一定对，最后的文章自己必须看一遍，不能把审核这件事完全交出去，毕竟文章是以自己的名义发出去的。</p>
+<h2 id="总结">总结</h2>
+<p>这篇文章主要记录我这几天摸索出来的 AI 辅助写作方法，其中不少思路来自下面提到的那篇<a href="#%E5%8F%82%E8%80%83%E8%B5%84%E6%96%99">参考文章</a>。那篇文章从语音输入讲到逐句整理，又讲到如何利用 Skill 保留自己的风格。作者还给出了具体例子，我感觉特别有参考价值。</p>
+<p>虽然我和他写的主题不一样，但思路是相通的。AI 最有用的地方，不是替我生成一篇文章，而是帮我处理那些重复、琐碎又耗时的环节。</p>
+<p>这也是我第一次主要靠语音输入和 AI 整理写完的博客。这样一路说下来，我的思路确实没那么容易断，相比纯用键盘手敲，效率也提高了很多。</p>
+<p>以前打字时，我经常需要停下来找字。因为我现在的主力机是 Ubuntu，系统默认使用 IBus 输入法框架，输入中文时特别难受，经常要找半天字词，思路很容易被打断。语音输入避开了这个问题，同时也能锻炼我描述问题和介绍事物的能力。</p>
+<p><del>输入法的问题，以后有空再折腾一下，说不定还能再写一篇博客。又挖了一个坑 🕳</del></p>
+<p>另一方面，折腾这套写作流程，也让我真正用上了之前学过的 Skills 和 Subagent，而不是学完以后就放在那里。</p>
+<p>总之，这套方法对我确实有用。AI 替我把杂活都干了，让我能把更多精力放回内容本身。</p>
+<p>最后，感谢<a href="#%E5%8F%82%E8%80%83%E8%B5%84%E6%96%99">参考文章</a>的作者，给了我不少启发。</p>
+<h2 id="参考资料">参考资料</h2>
+<ul>
+<li><a href="https://www.xiaoming.io/ai-writing-workflow/">AI 神助攻，写作效率提升 10 倍</a></li>
+</ul>
+
+<nav class="post-nav fullwidth">
+  <span>&larr; <a href="/cn/blog-dev-05-rss-subscription/">获取 RSS 以订阅博客</a></span>
+  <span><a href="/cn/stomach-sugar-water-and-stress/">胃病、糖水与压力</a> &rarr;</span>
+</nav>
+<hr>
+<div class="giscus-comments fullwidth">
+<script src="https://giscus.app/client.js"
+  data-repo="DSJZS/DSJZS.github.io"
+  data-repo-id="R_kgDOQuMMVg"
+  data-category="Announcements"
+  data-category-id="DIC_kwDOQuMMVs4C0OeT"
+  data-mapping="pathname"
+  data-strict="0"
+  data-reactions-enabled="1"
+  data-emit-metadata="0"
+  data-input-position="bottom"
+  data-theme="preferred_color_scheme"
+  data-lang="zh-CN"
+  crossorigin="anonymous"
+  async>
+</script>
+</div>
+
+</div>
+  <footer class="small">
+  
+  <script src="//cdn.jsdelivr.net/npm/@xiee/utils/js/fix-toc.min.js" defer></script>
+<script src="//cdn.jsdelivr.net/npm/@xiee/utils/js/key-buttons.min.js" defer></script>
+<link rel="stylesheet" href="//cdn.jsdelivr.net/npm/@xiee/utils/css/key-buttons.min.css">
+<script src="//cdn.jsdelivr.net/npm/@xiee/utils/js/heading-anchor.min.js" defer></script>
+<script src="//cdn.jsdelivr.net/npm/@xiee/utils/js/external-link.min.js" defer></script>
+<script src="//cdn.jsdelivr.net/npm/@xiee/utils/js/fullwidth.min.js" defer></script>
+<script src="/js/moe-counter.js" defer
+  data-moe-url="https://count.oyuanzi.top"
+  data-moe-page-id="50df3762612cf846f0dd59d6ae0b22ba"
+  data-moe-total-id="d039071e8430880ca95b9d203e387e6f"
+  data-moe-record-page="true"></script><script src="/js/menu-dropdown.js" defer></script>
+  
+  <span class="moe-counter" style="align-items: center; display: flex; justify-content: center" data-moe-counter="page" data-moe-theme="moebooru" data-moe-scale="1"><img alt="利用 AI 辅助写作 views" hidden><span></span></span>
+  
+  
+  
+  <hr/>
+  
+  
+  <p class="nav-bottom">
+    <span>© 成元 2025 - 2026</span>
+    <span class="menu-bottom">
+
+
+
+  
+
+
+<a href="https://creativecommons.org/licenses/by-nc-sa/4.0/">版权</a>
+<a href="/cn/index.xml" type="application/rss+xml" title="RSS 订阅">订阅</a>
+<a href="#">登顶</a>
+
+</span>
+  </p>
+  
+  </footer>
+  </body>
+</html>
+

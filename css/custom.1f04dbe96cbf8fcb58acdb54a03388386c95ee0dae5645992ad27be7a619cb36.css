@@ -1,0 +1,328 @@
+body {
+  font-family: "Source Han Serif SC", "Source Han Serif CN", "Source Han Serif", "Noto Serif CJK SC", "Noto Serif SC", "Songti SC", "SimSun", serif;
+}
+
+.single .article-meta,
+.single .main {
+  font-size: 110%;
+}
+
+@media (min-width: 768px) {
+  .single .main {
+    width: 90%;
+  }
+}
+
+.nav-top .menu {
+  font-family: Jost, Optima, Candara, sans-serif;
+}
+.nav-top .menu > span > a,
+.menu-dropdown summary {
+  text-decoration: underline;
+}
+.menu-dropdown {
+  display: inline-block;
+  position: relative;
+  margin: .5rem 0 0 .5em;
+  text-align: left;
+}
+.menu-dropdown summary {
+  cursor: pointer;
+  list-style: none;
+}
+.menu-dropdown summary::-webkit-details-marker {
+  display: none;
+}
+.menu-dropdown summary::after {
+  content: " ▾";
+}
+.menu-dropdown[open] summary::after {
+  content: " ▴";
+}
+.menu-dropdown-links {
+  position: absolute;
+  right: 0;
+  z-index: 10;
+  box-sizing: border-box;
+  width: 100%;
+  margin-top: .4em;
+  padding: .35em 0;
+  background: var(--bg-body, white);
+  border: 1px solid;
+  box-shadow: 0 .2em .6em #0002;
+}
+.menu-dropdown-links a {
+  display: block;
+  padding: .35em .8em;
+  white-space: nowrap;
+}
+.menu-dropdown-links a:hover,
+.menu-dropdown-links a:focus-visible,
+.menu-dropdown-links a[aria-current] {
+  text-decoration: underline;
+  text-underline-offset: .2em;
+}
+.menu-dropdown summary:focus-visible {
+  outline: 2px solid;
+  outline-offset: 3px;
+}
+@media (min-width: 768px) {
+  .menu-dropdown {
+    margin-left: 1em;
+  }
+}
+.article-meta .post-meta-line {
+  align-items: baseline;
+  font-size: 1.17rem;
+  flex-wrap: wrap;
+}
+h1.title {
+  font-style: normal;
+}
+h1.title::before {
+  content: "☼";
+}
+
+.single .main h3 {
+  font-variant: normal;
+}
+.single .main h3,
+.single .main h4,
+.single .main h5,
+.single .main h6 {
+  text-align: center;
+}
+.logo img {
+  display: inline-block;
+  max-height: 2rem;
+  position: static;
+  vertical-align: middle;
+}
+@media (min-width: 768px) {
+  .logo img {
+    max-height: 4rem;
+    position: absolute;
+    top: 2em;
+  }
+}
+blockquote.alert {
+  border-left-width: 5px;
+}
+blockquote.alert-note {
+  background: #eef7ff;
+  border-left-color: #65bbee;
+}
+blockquote.alert-tip {
+  background: #f0fff0;
+  border-left-color: #55aa55;
+}
+blockquote.alert-warn {
+  background: #fff6e5;
+  border-left-color: #ffbb78;
+}
+blockquote.alert-error {
+  background: #fff0f0;
+  border-left-color: #cc3334;
+}
+
+.main del,
+.home del {
+  -webkit-box-decoration-break: clone;
+  box-decoration-break: clone;
+  -webkit-text-fill-color: transparent;
+  background-color: #111;
+  border-radius: 2px;
+  box-shadow: inset 0 0 0 999px #111;
+  color: transparent;
+  padding: 0 .15em;
+  text-decoration-line: none;
+  transition: background-color .15s ease, box-shadow .15s ease, color .15s ease;
+}
+.main del:hover,
+.main del:focus,
+.main del:active,
+.home del:hover,
+.home del:focus,
+.home del:active {
+  -webkit-text-fill-color: currentColor;
+  background-color: transparent;
+  box-shadow: none;
+  color: inherit;
+}
+
+.single blockquote:not(.alert) {
+  background: transparent;
+  border-left-width: 2px;
+  padding: 0 0 0 1em;
+}
+.giscus-comments {
+  margin-top: 2rem;
+}
+
+.archive {
+  max-width: none;
+  width: 100%;
+}
+.archive > h2 {
+  text-align: initial;
+}
+.single .archive-years > h3 {
+  text-align: initial;
+}
+.taxonomy-list {
+  padding-left: 0;
+}
+.taxonomy-list li {
+  list-style: none;
+}
+.archive-search #search-input {
+  width: 100%;
+  font-size: 1.2em;
+  padding: .5em;
+}
+.archive-search .search-results b {
+  background-color: yellow;
+}
+.archive-search .search-preview {
+  margin-left: 2em;
+}
+.single .archive-search .search-results .toc-line {
+  border-bottom: none;
+}
+.search-results .toc-line > a {
+  font-style: normal;
+}
+
+@media (hover: hover) and (pointer: fine) {
+  #TableOfContents a:hover {
+    position: static;
+    inset: auto;
+  }
+  #TableOfContents .toc-link-label {
+    display: inline-block;
+    transition: transform .08s ease-out;
+  }
+  #TableOfContents a:hover > .toc-link-label {
+    transform: translate(1px, 1px);
+  }
+}
+
+.log-list ul {
+  padding-left: 1.5rem;
+}
+.log-list .log-date {
+  display: inline-block;
+  min-width: 6.5rem;
+  color: #666;
+}
+.log-list .stats {
+  margin-top: 2rem;
+  font-size: .9em;
+  color: #666;
+  text-align: right;
+}
+
+.series-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 1.5rem;
+  align-items: stretch;
+}
+.series-card {
+  display: flex;
+  flex-direction: column;
+  min-width: 0;
+  padding: 1rem 1.25rem;
+  background: var(--bg-block);
+  border: 1px solid var(--border-color);
+  box-shadow: var(--box-shadow);
+}
+.series-card-title {
+  margin: 0 0 .75rem;
+  text-align: initial;
+}
+.single .main .series-card-title,
+.single .main.series-detail-page > h2 {
+  border-bottom: 0;
+}
+.series-card-title sup {
+  margin-left: .2em;
+  font-size: .65em;
+  font-weight: normal;
+}
+.series-card-list {
+  margin: 0;
+  padding-left: 1.25rem;
+}
+.series-card-more {
+  margin-top: auto;
+  padding-top: .75rem;
+  text-align: right;
+}
+.series-placeholder {
+  color: #666;
+}
+
+@media (max-width: 767px) {
+  .series-grid {
+    grid-template-columns: minmax(0, 1fr);
+  }
+}
+
+@media (min-width: 768px) {
+  pre, table {
+    width: auto;
+    max-width: none;
+    margin-left: auto;
+  }
+}
+
+pre {
+  width: 100%;
+  max-width: 100%;
+  margin-left: 0;
+  overflow-x: auto;
+  overflow-y: hidden;
+  border: 1px solid var(--border-color);
+  box-shadow: var(--box-shadow);
+  background: var(--bg-block);
+}
+pre code {
+  display: block;
+  box-sizing: border-box;
+  min-width: 100%;
+  width: max-content;
+  max-width: none;
+  padding: 1em;
+  overflow: visible;
+  border: 0;
+  box-shadow: none;
+  white-space: pre;
+  word-break: normal;
+  overflow-wrap: normal;
+}
+
+
+.image-caption {
+  display: none;
+}
+
+.has-image-caption {
+  text-align: center;
+}
+.has-image-caption > img.markdown-image,
+.has-image-caption > a > img.markdown-image {
+  display: block;
+  margin-left: auto;
+  margin-right: auto;
+}
+.has-image-caption > .image-caption,
+.has-image-caption > a > .image-caption {
+  display: block;
+  margin: .35em auto 1em;
+  max-width: 100%;
+  color: #666;
+  font-size: .9em;
+  line-height: 1.4;
+  text-align: center;
+}

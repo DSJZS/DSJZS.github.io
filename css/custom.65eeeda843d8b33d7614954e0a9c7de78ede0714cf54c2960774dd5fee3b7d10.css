@@ -1,8 +1,11 @@
-body {
-  font-family: "Source Han Serif SC", "Source Han Serif CN", "Source Han Serif", "Noto Serif CJK SC", "Noto Serif SC", "Songti SC", "SimSun", serif;
+html {
+  scrollbar-gutter: stable;
 }
 
-.single .article-meta,
+body {
+  font-family: "Noto Serif CJK SC", serif;
+}
+
 .single .main {
   font-size: 110%;
 }
@@ -13,8 +16,8 @@ body {
   }
 }
 
-.nav-top .menu {
-  font-family: Jost, Optima, Candara, sans-serif;
+.menu, .meta-line, footer {
+  font-family: Jost, "Noto Sans CJK SC", sans-serif;
 }
 .nav-top .menu > span > a,
 .menu-dropdown summary {

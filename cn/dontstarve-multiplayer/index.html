@@ -1,0 +1,244 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    
+    
+    <title>饥荒(联机版)联机方法与实践 - Yuan&#39;s Blog</title>
+    <meta property="og:title" content="饥荒(联机版)联机方法与实践 - Yuan&#39;s Blog">
+    
+    
+      
+      <meta name="description" content="饥荒联机版的 Steam 好友联机简直没法正常游玩，不是找不到房间，就是卡掉线。
+[&amp;hellip;] 我和朋友们玩的时候实在受不了了，于是打算买一台带公网 IP 的服务器，自己建服游玩。但能直接跑饥荒的云服务器一般都比较贵。
+[&amp;hellip;] 所以折中的方案是用一台性能足够、价格较低的云服务器做中转，通过内网穿透连接我家用电脑上运行的饥荒服务器。
+[&amp;hellip;] 使用到的软件是 &amp;hellip;">
+      
+    
+
+    
+
+    
+
+    
+    
+    <link rel="stylesheet" href="/css/style.css">
+    
+    
+    
+    <link rel="stylesheet" href="/css/fonts.css">
+    
+    
+    
+    
+    
+    <link rel="stylesheet" href="/css/custom.65eeeda843d8b33d7614954e0a9c7de78ede0714cf54c2960774dd5fee3b7d10.css">
+    
+    
+    <link rel="icon" href="/img/favicon.ico">
+<link rel="stylesheet" href="https://indestructibletype.com/fonts/Jost.css">
+<script defer src="https://analytics.oyuanzi.top/script.js" data-website-id="364ed111-af19-45fb-ac57-b07decce7575" data-domains="blog.oyuanzi.top"></script>
+
+  </head>
+
+  
+  
+  
+  <body class="single cn">
+    <div class="crop-h"></div><div class="crop-v"></div><div class="crop-c"></div>
+    <nav class="nav-top small">
+    <div class="logo">
+    
+      
+      
+      <a href="/">
+      
+      <img src="/img/avatar.png" alt="Yuan&#39;s Blog" />
+      
+      </a>
+    
+    </div>
+    <div class="menu"><span><a href="/">首页</a></span><span><a href="/cn/about/">关于</a></span><span><a href="/cn/series/">系列</a></span><span><a href="/cn/tech/">技术</a></span><span><a href="/cn/essays/">随笔</a></span><details class="menu-dropdown active">
+        <summary>吃喝玩乐</summary>
+        <div class="menu-dropdown-links"><a href="/cn/food/">美食</a><a href="/cn/drinks/">饮品</a><a href="/cn/games/" aria-current="location">游戏</a></div>
+      </details><span><a href="/cn/">归档</a></span><span><a href="/cn/stats/">统计</a></span><span class="optional"><a href="/en/about/">EN</a></span>
+    </div>
+    </nav>
+
+
+
+
+<div class="article-meta">
+<h1 class="title">饥荒(联机版)联机方法与实践</h1>
+
+
+<h3 class="meta-line post-meta-line">
+  <span>
+  
+
+
+
+
+
+
+<span class="author">成元</span>
+<span class="meta-sep"> / </span>
+<span class="date">2026-12-08</span><span class="meta-sep"> / </span>
+<span class="word-count">约 609 字</span>
+<span class="meta-sep"> / </span>
+<span class="reading-time">预计阅读 2 分钟</span>
+<span class="meta-sep"> / </span>
+<span class="page-views"><span data-moe-page-views>—</span> 次浏览</span>
+
+
+  </span>
+  <span class="term"><span>&lt; </span><a href="/cn/games/" class="term-cat">游戏</a><span> &gt;</span></span>
+</h3>
+
+</div>
+
+<div class="main">
+
+
+
+
+
+<nav id="TableOfContents">
+  <ul>
+    <li><a href="#前言"><span class="toc-link-label">前言</span></a></li>
+    <li><a href="#方法"><span class="toc-link-label">方法</span></a></li>
+    <li><a href="#结语"><span class="toc-link-label">结语</span></a></li>
+    <li><a href="#参考资料"><span class="toc-link-label">参考资料</span></a></li>
+  </ul>
+</nav>
+
+
+<h2 id="前言">前言</h2>
+<p>饥荒联机版的 Steam 好友联机简直没法正常游玩，不是找不到房间，就是卡掉线。</p>
+<p>我和朋友们玩的时候实在受不了了，于是打算买一台带公网 IP 的服务器，自己建服游玩。但能直接跑饥荒的云服务器一般都比较贵。</p>
+<p>所以折中的方案是用一台性能足够、价格较低的云服务器做中转，通过内网穿透连接我家用电脑上运行的饥荒服务器。</p>
+<p>使用到的软件是 frp，安装方法参考我之前写的文章<a href="/cn/frp-port-forwarding-intranet-access/">《基于 frp 的端口转发功能实现内网穿透》</a>。</p>
+<h2 id="方法">方法</h2>
+<p>饥荒的一个游戏房间需要用到两个服务器端口，一个用于主世界（一般为 10999），一个用于洞穴（一般为 10998）。</p>
+<p>了解到这一点后，我们用 frp 转发这两个端口，就可以实现内网穿透。</p>
+<p>云服务器上的 frps 配置文件可以这样写：</p>
+<pre><code class="language-toml">bindPort =39824
+
+auth.method = &quot;token&quot;
+auth.token = &quot;2cd094f9a20fa2fd6482e990b9ab85c809b64fb174dd5dc6a7d0f57de5472237&quot;
+
+transport.tls.force = true
+transport.tcpMux = true
+</code></pre>
+<p>客户端上的 frpc 配置文件可以这样写：</p>
+<pre><code class="language-toml">serverAddr = &quot;服务器的公网 IP&quot;
+serverPort = 39824
+
+auth.method = &quot;token&quot;
+auth.token = &quot;2cd094f9a20fa2fd6482e990b9ab85c809b64fb174dd5dc6a7d0f57de5472237&quot;
+
+transport.protocol = &quot;tcp&quot;
+transport.tls.enable = true
+transport.tcpMux = true
+
+[[proxies]]
+name = &quot;dst-master&quot;
+type = &quot;udp&quot;
+localIP = &quot;127.0.0.1&quot;
+localPort = 10999
+remotePort = 10999
+
+[[proxies]]
+name = &quot;dst-caves&quot;
+type = &quot;udp&quot;
+localIP = &quot;127.0.0.1&quot;
+localPort = 10998
+remotePort = 10998
+</code></pre>
+<p>然后分别启动 frps 和 frpc 实现内网穿透。</p>
+<p>注意不要泄漏 token。不必和我写的一样，可以使用 <code>openssl rand -hex 32</code> 生成。</p>
+<p>记得在云服务器的防火墙（或者安全组）中开放 <code>serverPort</code> 对应的端口，以及 10999 和 10998 端口。</p>
+<p>最后在饥荒联机版的主页面打开控制他，输入</p>
+<pre><code>c_connect(&quot;服务器的公网 IP&quot;, 10999)
+</code></pre>
+<p>即可进入房间。</p>
+<h2 id="结语">结语</h2>
+<p>这种方法的延迟主要来自于 <code>游戏客户端 -&gt; 中转服务器 -&gt; 游戏服务器</code>。</p>
+<p><strong>建议选一个离大家都近的服务器</strong>，不然只能穿甲站撸了()</p>
+<h2 id="参考资料">参考资料</h2>
+<ul>
+<li><a href="https://zhuanlan.zhihu.com/p/1901055668028413349">饥荒联机版内网穿透方法及常见问题解答 | 不明所以</a></li>
+</ul>
+
+<nav class="post-nav fullwidth">
+  <span>&larr; <a href="/cn/civilization-6-multiplayer/">文明 6 联机方法与实践</a></span>
+  <span><a href="/cn/frp-port-forwarding-intranet-access/">基于 frp 的端口转发功能实现内网穿透</a> &rarr;</span>
+</nav>
+<hr>
+<div class="giscus-comments fullwidth">
+<script src="https://giscus.app/client.js"
+  data-repo="DSJZS/DSJZS.github.io"
+  data-repo-id="R_kgDOQuMMVg"
+  data-category="Announcements"
+  data-category-id="DIC_kwDOQuMMVs4C0OeT"
+  data-mapping="pathname"
+  data-strict="0"
+  data-reactions-enabled="1"
+  data-emit-metadata="0"
+  data-input-position="bottom"
+  data-theme="preferred_color_scheme"
+  data-lang="zh-CN"
+  crossorigin="anonymous"
+  async>
+</script>
+</div>
+
+</div>
+  <footer class="small">
+  
+  <script src="//cdn.jsdelivr.net/npm/@xiee/utils/js/fix-toc.min.js" defer></script>
+<link rel="stylesheet" href="//cdn.jsdelivr.net/npm/@xiee/utils/css/prism-xcode.min.css">
+<script src="//cdn.jsdelivr.net/npm/prismjs@1.29.0/components/prism-core.min.js" defer></script>
+<script src="//cdn.jsdelivr.net/npm/prismjs@1.29.0/plugins/autoloader/prism-autoloader.min.js" defer></script>
+<script src="//cdn.jsdelivr.net/npm/@xiee/utils/js/copy-button.min.js" defer></script>
+<link rel="stylesheet" href="//cdn.jsdelivr.net/npm/@xiee/utils/css/copy-button.min.css">
+<script src="//cdn.jsdelivr.net/npm/@xiee/utils/js/key-buttons.min.js" defer></script>
+<link rel="stylesheet" href="//cdn.jsdelivr.net/npm/@xiee/utils/css/key-buttons.min.css">
+<script src="//cdn.jsdelivr.net/npm/@xiee/utils/js/heading-anchor.min.js" defer></script>
+<script src="//cdn.jsdelivr.net/npm/@xiee/utils/js/external-link.min.js" defer></script>
+<script src="//cdn.jsdelivr.net/npm/@xiee/utils/js/fullwidth.min.js" defer></script>
+<script src="/js/moe-counter.js" defer
+  data-moe-url="https://count.oyuanzi.top"
+  data-moe-page-id="9befb94f77ef0d9a439a5761fb0e511c"
+  data-moe-total-id="d039071e8430880ca95b9d203e387e6f"
+  data-moe-record-page="true"></script><script src="/js/menu-dropdown.js" defer></script>
+  
+  <span class="moe-counter" style="align-items: center; display: flex; justify-content: center" data-moe-counter="page" data-moe-theme="moebooru" data-moe-scale="1"><img alt="饥荒(联机版)联机方法与实践 views" hidden><span></span></span>
+  
+  
+  
+  <hr/>
+  
+  
+  <p class="nav-bottom">
+    <span>© 成元 2025 - 2026</span>
+    <span class="menu-bottom">
+
+
+
+  
+
+
+<a href="https://creativecommons.org/licenses/by-nc-sa/4.0/">版权</a>
+<a href="/cn/index.xml" type="application/rss+xml" title="RSS 订阅">订阅</a>
+<a href="#">登顶</a>
+
+</span>
+  </p>
+  
+  </footer>
+  </body>
+</html>
+

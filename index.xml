@@ -10,6 +10,22 @@
     <atom:link href="https://blog.oyuanzi.top/index.xml" rel="self" type="application/rss+xml" />
     
     <item>
+      <title>文明 6 联机方法与实践</title>
+      <link>https://blog.oyuanzi.top/cn/civilization-6-multiplayer/</link>
+      <pubDate>Tue, 08 Dec 2026 23:21:47 +0800</pubDate>
+      <guid>https://blog.oyuanzi.top/cn/civilization-6-multiplayer/</guid>
+      <description>&lt;h2 id=&#34;前言&#34;&gt;前言&lt;/h2&gt;&#xA;&lt;p&gt;每次在 Steam 上重新下载文明 6，兴冲冲地加入朋友的房间，总是因为各种各样的原因掉线，然后就再也进不了服务器了()&lt;/p&gt;&#xA;&lt;p&gt;最近我终于是忍不了了！于是折腾了一下连接方案。&lt;/p&gt;</description>
+    </item>
+    
+    <item>
+      <title>饥荒(联机版)联机方法与实践</title>
+      <link>https://blog.oyuanzi.top/cn/dontstarve-multiplayer/</link>
+      <pubDate>Tue, 08 Dec 2026 23:21:31 +0800</pubDate>
+      <guid>https://blog.oyuanzi.top/cn/dontstarve-multiplayer/</guid>
+      <description>&lt;h2 id=&#34;前言&#34;&gt;前言&lt;/h2&gt;&#xA;&lt;p&gt;饥荒联机版的 Steam 好友联机简直没法正常游玩，不是找不到房间，就是卡掉线。&lt;/p&gt;&#xA;&lt;p&gt;我和朋友们玩的时候实在受不了了，于是打算买一台带公网 IP 的服务器，自己建服游玩。但能直接跑饥荒的云服务器一般都比较贵。&lt;/p&gt;</description>
+    </item>
+    
+    <item>
       <title>基于 frp 的端口转发功能实现内网穿透</title>
       <link>https://blog.oyuanzi.top/cn/frp-port-forwarding-intranet-access/</link>
       <pubDate>Wed, 02 Dec 2026 22:33:51 +0800</pubDate>

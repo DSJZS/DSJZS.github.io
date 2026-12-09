@@ -2,20 +2,17 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
   xmlns:xhtml="http://www.w3.org/1999/xhtml">
   <url>
-    <loc>https://blog.oyuanzi.top/categories/</loc>
-    <lastmod>2026-12-09T23:22:14+08:00</lastmod>
+    <loc>https://blog.oyuanzi.top/cn/civilization-6-multiplayer/</loc>
+    <lastmod>2026-12-09T23:49:03+08:00</lastmod>
+  </url><url>
+    <loc>https://blog.oyuanzi.top/cn/dontstarve-multiplayer/</loc>
+    <lastmod>2026-12-09T23:49:03+08:00</lastmod>
   </url><url>
     <loc>https://blog.oyuanzi.top/cn/frp-port-forwarding-intranet-access/</loc>
     <lastmod>2026-12-09T12:09:02+08:00</lastmod>
   </url><url>
     <loc>https://blog.oyuanzi.top/cn/ssh-port-forwarding-intranet-access/</loc>
     <lastmod>2026-12-08T23:19:48+08:00</lastmod>
-  </url><url>
-    <loc>https://blog.oyuanzi.top/tags/nginx/</loc>
-    <lastmod>2026-12-04T21:20:29+08:00</lastmod>
-  </url><url>
-    <loc>https://blog.oyuanzi.top/tags/</loc>
-    <lastmod>2026-12-09T23:22:14+08:00</lastmod>
   </url><url>
     <loc>https://blog.oyuanzi.top/cn/nginx-introduction/</loc>
     <lastmod>2026-12-04T21:20:29+08:00</lastmod>
@@ -26,9 +23,6 @@
     <loc>https://blog.oyuanzi.top/cn/server-port-timeout/</loc>
     <lastmod>2026-12-08T23:19:48+08:00</lastmod>
   </url><url>
-    <loc>https://blog.oyuanzi.top/tags/https/</loc>
-    <lastmod>2026-12-04T21:20:29+08:00</lastmod>
-  </url><url>
     <loc>https://blog.oyuanzi.top/cn/https-encryption-basics/</loc>
     <lastmod>2026-12-04T21:20:29+08:00</lastmod>
   </url><url>
@@ -37,12 +31,6 @@
   </url><url>
     <loc>https://blog.oyuanzi.top/cn/life-is-like-this/</loc>
     <lastmod>2026-12-09T23:22:14+08:00</lastmod>
-  </url><url>
-    <loc>https://blog.oyuanzi.top/tags/sql/</loc>
-    <lastmod>2026-12-04T21:20:29+08:00</lastmod>
-  </url><url>
-    <loc>https://blog.oyuanzi.top/tags/sqlite/</loc>
-    <lastmod>2026-12-04T21:20:29+08:00</lastmod>
   </url><url>
     <loc>https://blog.oyuanzi.top/cn/sqlite-03-database-tables/</loc>
     <lastmod>2026-12-04T21:20:29+08:00</lastmod>
@@ -161,16 +149,10 @@
     <loc>https://blog.oyuanzi.top/cn/makefile-01-gnu-make-basics/</loc>
     <lastmod>2026-12-04T21:20:29+08:00</lastmod>
   </url><url>
-    <loc>https://blog.oyuanzi.top/tags/git/</loc>
-    <lastmod>2026-12-04T21:20:29+08:00</lastmod>
-  </url><url>
     <loc>https://blog.oyuanzi.top/cn/git-01-introduction/</loc>
     <lastmod>2026-12-04T21:20:29+08:00</lastmod>
   </url><url>
     <loc>https://blog.oyuanzi.top/cn/scala-01-chisel-syntax/</loc>
-    <lastmod>2026-12-04T21:20:29+08:00</lastmod>
-  </url><url>
-    <loc>https://blog.oyuanzi.top/tags/fsm/</loc>
     <lastmod>2026-12-04T21:20:29+08:00</lastmod>
   </url><url>
     <loc>https://blog.oyuanzi.top/cn/hdl-02-verilog-circuits/</loc>
@@ -263,9 +245,6 @@
     <loc>https://blog.oyuanzi.top/cn/2025-year-end-review/</loc>
     <lastmod>2026-12-06T23:14:28+08:00</lastmod>
   </url><url>
-    <loc>https://blog.oyuanzi.top/tags/%E5%89%8D%E7%AB%AF/</loc>
-    <lastmod>2026-12-04T21:20:29+08:00</lastmod>
-  </url><url>
     <loc>https://blog.oyuanzi.top/cn/frontend-outsider-rant/</loc>
     <lastmod>2026-12-04T21:20:29+08:00</lastmod>
   </url><url>
@@ -285,202 +264,199 @@
     <lastmod>2026-12-04T21:20:29+08:00</lastmod>
   </url><url>
     <loc>https://blog.oyuanzi.top/en/about/</loc>
-    <lastmod>2026-12-04T21:20:29+08:00</lastmod>
+    <lastmod>2026-12-09T23:49:03+08:00</lastmod>
   </url><url>
     <loc>https://blog.oyuanzi.top/cn/about/</loc>
     <lastmod>2026-12-05T21:13:40+08:00</lastmod>
   </url><url>
-    <loc>https://blog.oyuanzi.top/tags/ai-coding/</loc>
-    <lastmod>2026-07-15T11:49:51+08:00</lastmod>
+    <loc>https://blog.oyuanzi.top/cn/tags/ai-coding/</loc>
+    <lastmod>2026-12-09T23:49:03+08:00</lastmod>
   </url><url>
-    <loc>https://blog.oyuanzi.top/tags/algorithm/</loc>
-    <lastmod>2026-07-24T00:13:33+08:00</lastmod>
+    <loc>https://blog.oyuanzi.top/cn/tags/algorithm/</loc>
+    <lastmod>2026-12-09T23:49:03+08:00</lastmod>
   </url><url>
-    <loc>https://blog.oyuanzi.top/tags/android/</loc>
-    <lastmod>2026-08-12T13:18:07+08:00</lastmod>
+    <loc>https://blog.oyuanzi.top/cn/tags/android/</loc>
+    <lastmod>2026-12-09T23:49:03+08:00</lastmod>
   </url><url>
-    <loc>https://blog.oyuanzi.top/tags/apt/</loc>
-    <lastmod>2026-02-18T22:42:21+08:00</lastmod>
+    <loc>https://blog.oyuanzi.top/cn/tags/apt/</loc>
+    <lastmod>2026-12-09T23:49:03+08:00</lastmod>
   </url><url>
     <loc>https://blog.oyuanzi.top/en/</loc>
     <lastmod>2026-11-24T14:00:52+08:00</lastmod>
   </url><url>
-    <loc>https://blog.oyuanzi.top/tags/blog/</loc>
-    <lastmod>2026-07-06T18:07:10+08:00</lastmod>
+    <loc>https://blog.oyuanzi.top/cn/tags/blog/</loc>
+    <lastmod>2026-12-09T23:49:03+08:00</lastmod>
   </url><url>
-    <loc>https://blog.oyuanzi.top/tags/bluetooth/</loc>
-    <lastmod>2025-12-26T14:04:17+08:00</lastmod>
+    <loc>https://blog.oyuanzi.top/cn/tags/bluetooth/</loc>
+    <lastmod>2026-12-09T23:49:03+08:00</lastmod>
   </url><url>
-    <loc>https://blog.oyuanzi.top/tags/bootloader/</loc>
-    <lastmod>2026-04-06T18:51:03+08:00</lastmod>
+    <loc>https://blog.oyuanzi.top/cn/tags/bootloader/</loc>
+    <lastmod>2026-12-09T23:49:03+08:00</lastmod>
   </url><url>
-    <loc>https://blog.oyuanzi.top/tags/c/</loc>
-    <lastmod>2025-12-26T14:04:17+08:00</lastmod>
+    <loc>https://blog.oyuanzi.top/cn/tags/c/</loc>
+    <lastmod>2026-12-09T23:49:03+08:00</lastmod>
   </url><url>
-    <loc>https://blog.oyuanzi.top/tags/c&#43;&#43;/</loc>
-    <lastmod>2026-03-05T22:59:37+08:00</lastmod>
+    <loc>https://blog.oyuanzi.top/cn/tags/c&#43;&#43;/</loc>
+    <lastmod>2026-12-09T23:49:03+08:00</lastmod>
   </url><url>
-    <loc>https://blog.oyuanzi.top/tags/codex/</loc>
-    <lastmod>2026-07-12T23:32:58+08:00</lastmod>
+    <loc>https://blog.oyuanzi.top/cn/tags/codex/</loc>
+    <lastmod>2026-12-09T23:49:03+08:00</lastmod>
   </url><url>
-    <loc>https://blog.oyuanzi.top/tags/data-structure/</loc>
-    <lastmod>2026-08-29T18:36:15+08:00</lastmod>
+    <loc>https://blog.oyuanzi.top/cn/tags/data-structure/</loc>
+    <lastmod>2026-12-09T23:49:03+08:00</lastmod>
   </url><url>
-    <loc>https://blog.oyuanzi.top/tags/device-tree/</loc>
-    <lastmod>2026-03-22T23:23:09+08:00</lastmod>
+    <loc>https://blog.oyuanzi.top/cn/tags/device-tree/</loc>
+    <lastmod>2026-12-09T23:49:03+08:00</lastmod>
   </url><url>
-    <loc>https://blog.oyuanzi.top/tags/docker/</loc>
-    <lastmod>2026-03-05T22:59:37+08:00</lastmod>
+    <loc>https://blog.oyuanzi.top/cn/tags/docker/</loc>
+    <lastmod>2026-12-09T23:49:03+08:00</lastmod>
   </url><url>
-    <loc>https://blog.oyuanzi.top/tags/dpkg/</loc>
-    <lastmod>2026-02-18T22:42:21+08:00</lastmod>
-  </url><url>
-    <loc>https://blog.oyuanzi.top/categories/drinks/</loc>
-    <lastmod>2026-12-04T21:20:29+08:00</lastmod>
+    <loc>https://blog.oyuanzi.top/cn/tags/dpkg/</loc>
+    <lastmod>2026-12-09T23:49:03+08:00</lastmod>
   </url><url>
     <loc>https://blog.oyuanzi.top/en/drinks/</loc>
-    <lastmod>2026-12-04T21:20:29+08:00</lastmod>
+    <lastmod>2026-12-09T23:49:03+08:00</lastmod>
   </url><url>
-    <loc>https://blog.oyuanzi.top/tags/ecs/</loc>
-    <lastmod>2026-08-16T21:55:51+08:00</lastmod>
+    <loc>https://blog.oyuanzi.top/cn/tags/ecs/</loc>
+    <lastmod>2026-12-09T23:49:03+08:00</lastmod>
   </url><url>
-    <loc>https://blog.oyuanzi.top/tags/esp32/</loc>
-    <lastmod>2025-12-26T14:04:17+08:00</lastmod>
-  </url><url>
-    <loc>https://blog.oyuanzi.top/categories/essays/</loc>
-    <lastmod>2026-12-04T21:20:29+08:00</lastmod>
+    <loc>https://blog.oyuanzi.top/cn/tags/esp32/</loc>
+    <lastmod>2026-12-09T23:49:03+08:00</lastmod>
   </url><url>
     <loc>https://blog.oyuanzi.top/en/essays/</loc>
-    <lastmod>2026-12-04T21:20:29+08:00</lastmod>
+    <lastmod>2026-12-09T23:49:03+08:00</lastmod>
   </url><url>
-    <loc>https://blog.oyuanzi.top/tags/ffmpeg/</loc>
-    <lastmod>2026-08-08T17:50:38+08:00</lastmod>
-  </url><url>
-    <loc>https://blog.oyuanzi.top/categories/food/</loc>
-    <lastmod>2026-12-04T21:20:29+08:00</lastmod>
+    <loc>https://blog.oyuanzi.top/cn/tags/ffmpeg/</loc>
+    <lastmod>2026-12-09T23:49:03+08:00</lastmod>
   </url><url>
     <loc>https://blog.oyuanzi.top/en/food/</loc>
-    <lastmod>2026-12-04T21:20:29+08:00</lastmod>
+    <lastmod>2026-12-09T23:49:03+08:00</lastmod>
   </url><url>
-    <loc>https://blog.oyuanzi.top/categories/games/</loc>
-    <lastmod>2026-12-04T21:20:29+08:00</lastmod>
+    <loc>https://blog.oyuanzi.top/cn/tags/fsm/</loc>
+    <lastmod>2026-12-09T23:49:03+08:00</lastmod>
   </url><url>
     <loc>https://blog.oyuanzi.top/en/games/</loc>
-    <lastmod>2026-12-04T21:20:29+08:00</lastmod>
+    <lastmod>2026-12-09T23:49:03+08:00</lastmod>
   </url><url>
-    <loc>https://blog.oyuanzi.top/tags/gcc/</loc>
-    <lastmod>2026-03-05T22:59:37+08:00</lastmod>
+    <loc>https://blog.oyuanzi.top/cn/tags/gcc/</loc>
+    <lastmod>2026-12-09T23:49:03+08:00</lastmod>
   </url><url>
-    <loc>https://blog.oyuanzi.top/tags/gd32/</loc>
-    <lastmod>2026-04-06T18:51:03+08:00</lastmod>
+    <loc>https://blog.oyuanzi.top/cn/tags/gd32/</loc>
+    <lastmod>2026-12-09T23:49:03+08:00</lastmod>
   </url><url>
-    <loc>https://blog.oyuanzi.top/tags/gdb/</loc>
-    <lastmod>2026-01-12T23:32:39+08:00</lastmod>
+    <loc>https://blog.oyuanzi.top/cn/tags/gdb/</loc>
+    <lastmod>2026-12-09T23:49:03+08:00</lastmod>
   </url><url>
-    <loc>https://blog.oyuanzi.top/tags/hdl/</loc>
-    <lastmod>2026-04-25T21:29:10+08:00</lastmod>
+    <loc>https://blog.oyuanzi.top/cn/tags/git/</loc>
+    <lastmod>2026-12-09T23:49:03+08:00</lastmod>
   </url><url>
-    <loc>https://blog.oyuanzi.top/tags/hugo/</loc>
-    <lastmod>2025-12-25T15:30:45+08:00</lastmod>
+    <loc>https://blog.oyuanzi.top/cn/tags/hdl/</loc>
+    <lastmod>2026-12-09T23:49:03+08:00</lastmod>
   </url><url>
-    <loc>https://blog.oyuanzi.top/tags/kotlin/</loc>
-    <lastmod>2026-08-12T13:18:07+08:00</lastmod>
+    <loc>https://blog.oyuanzi.top/cn/tags/https/</loc>
+    <lastmod>2026-12-09T23:49:03+08:00</lastmod>
   </url><url>
-    <loc>https://blog.oyuanzi.top/tags/linux/</loc>
-    <lastmod>2025-12-25T15:30:45+08:00</lastmod>
+    <loc>https://blog.oyuanzi.top/cn/tags/hugo/</loc>
+    <lastmod>2026-12-09T23:49:03+08:00</lastmod>
   </url><url>
-    <loc>https://blog.oyuanzi.top/tags/makefile/</loc>
-    <lastmod>2026-03-05T22:59:37+08:00</lastmod>
+    <loc>https://blog.oyuanzi.top/cn/tags/kotlin/</loc>
+    <lastmod>2026-12-09T23:49:03+08:00</lastmod>
   </url><url>
-    <loc>https://blog.oyuanzi.top/tags/markdown/</loc>
-    <lastmod>2026-07-24T17:24:25+08:00</lastmod>
+    <loc>https://blog.oyuanzi.top/cn/tags/linux/</loc>
+    <lastmod>2026-12-09T23:49:03+08:00</lastmod>
   </url><url>
-    <loc>https://blog.oyuanzi.top/tags/mcu/</loc>
-    <lastmod>2026-04-06T18:51:03+08:00</lastmod>
+    <loc>https://blog.oyuanzi.top/cn/tags/makefile/</loc>
+    <lastmod>2026-12-09T23:49:03+08:00</lastmod>
   </url><url>
-    <loc>https://blog.oyuanzi.top/tags/music/</loc>
-    <lastmod>2025-12-25T23:17:53+08:00</lastmod>
+    <loc>https://blog.oyuanzi.top/cn/tags/markdown/</loc>
+    <lastmod>2026-12-09T23:49:03+08:00</lastmod>
   </url><url>
-    <loc>https://blog.oyuanzi.top/tags/ota/</loc>
-    <lastmod>2026-04-06T18:51:03+08:00</lastmod>
+    <loc>https://blog.oyuanzi.top/cn/tags/mcu/</loc>
+    <lastmod>2026-12-09T23:49:03+08:00</lastmod>
   </url><url>
-    <loc>https://blog.oyuanzi.top/tags/poem/</loc>
-    <lastmod>2026-07-11T16:45:29+08:00</lastmod>
+    <loc>https://blog.oyuanzi.top/cn/tags/music/</loc>
+    <lastmod>2026-12-09T23:49:03+08:00</lastmod>
   </url><url>
-    <loc>https://blog.oyuanzi.top/tags/rtos/</loc>
-    <lastmod>2026-04-12T21:07:54+08:00</lastmod>
+    <loc>https://blog.oyuanzi.top/cn/tags/nginx/</loc>
+    <lastmod>2026-12-09T23:49:03+08:00</lastmod>
   </url><url>
-    <loc>https://blog.oyuanzi.top/tags/scala/</loc>
-    <lastmod>2026-04-28T10:35:46+08:00</lastmod>
+    <loc>https://blog.oyuanzi.top/cn/tags/ota/</loc>
+    <lastmod>2026-12-09T23:49:03+08:00</lastmod>
   </url><url>
-    <loc>https://blog.oyuanzi.top/tags/sdl/</loc>
-    <lastmod>2026-08-09T20:26:04+08:00</lastmod>
+    <loc>https://blog.oyuanzi.top/cn/tags/poem/</loc>
+    <lastmod>2026-12-09T23:49:03+08:00</lastmod>
+  </url><url>
+    <loc>https://blog.oyuanzi.top/cn/tags/rtos/</loc>
+    <lastmod>2026-12-09T23:49:03+08:00</lastmod>
+  </url><url>
+    <loc>https://blog.oyuanzi.top/cn/tags/scala/</loc>
+    <lastmod>2026-12-09T23:49:03+08:00</lastmod>
+  </url><url>
+    <loc>https://blog.oyuanzi.top/cn/tags/sdl/</loc>
+    <lastmod>2026-12-09T23:49:03+08:00</lastmod>
   </url><url>
     <loc>https://blog.oyuanzi.top/en/series/</loc>
     <lastmod>2026-08-15T20:28:23+08:00</lastmod>
   </url><url>
-    <loc>https://blog.oyuanzi.top/tags/shell/</loc>
-    <lastmod>2025-12-25T22:09:59+08:00</lastmod>
+    <loc>https://blog.oyuanzi.top/cn/tags/shell/</loc>
+    <lastmod>2026-12-09T23:49:03+08:00</lastmod>
   </url><url>
-    <loc>https://blog.oyuanzi.top/tags/stl/</loc>
-    <lastmod>2026-07-22T09:58:00+08:00</lastmod>
+    <loc>https://blog.oyuanzi.top/cn/tags/sql/</loc>
+    <lastmod>2026-12-09T23:49:03+08:00</lastmod>
   </url><url>
-    <loc>https://blog.oyuanzi.top/tags/stm32/</loc>
-    <lastmod>2026-04-06T18:51:03+08:00</lastmod>
+    <loc>https://blog.oyuanzi.top/cn/tags/sqlite/</loc>
+    <lastmod>2026-12-09T23:49:03+08:00</lastmod>
   </url><url>
-    <loc>https://blog.oyuanzi.top/categories/tech/</loc>
-    <lastmod>2026-12-04T21:20:29+08:00</lastmod>
+    <loc>https://blog.oyuanzi.top/cn/tags/stl/</loc>
+    <lastmod>2026-12-09T23:49:03+08:00</lastmod>
+  </url><url>
+    <loc>https://blog.oyuanzi.top/cn/tags/stm32/</loc>
+    <lastmod>2026-12-09T23:49:03+08:00</lastmod>
   </url><url>
     <loc>https://blog.oyuanzi.top/en/tech/</loc>
-    <lastmod>2026-12-04T21:20:29+08:00</lastmod>
+    <lastmod>2026-12-09T23:49:03+08:00</lastmod>
   </url><url>
-    <loc>https://blog.oyuanzi.top/tags/verilog/</loc>
-    <lastmod>2026-04-25T21:29:10+08:00</lastmod>
+    <loc>https://blog.oyuanzi.top/cn/tags/verilog/</loc>
+    <lastmod>2026-12-09T23:49:03+08:00</lastmod>
   </url><url>
-    <loc>https://blog.oyuanzi.top/tags/vitepress/</loc>
-    <lastmod>2026-08-19T14:40:49+08:00</lastmod>
+    <loc>https://blog.oyuanzi.top/cn/tags/vitepress/</loc>
+    <lastmod>2026-12-09T23:49:03+08:00</lastmod>
   </url><url>
-    <loc>https://blog.oyuanzi.top/tags/vm/</loc>
-    <lastmod>2026-08-17T23:44:45+08:00</lastmod>
+    <loc>https://blog.oyuanzi.top/cn/tags/vm/</loc>
+    <lastmod>2026-12-09T23:49:03+08:00</lastmod>
   </url><url>
-    <loc>https://blog.oyuanzi.top/tags/wi-fi/</loc>
-    <lastmod>2026-01-05T21:38:23+08:00</lastmod>
+    <loc>https://blog.oyuanzi.top/cn/tags/wi-fi/</loc>
+    <lastmod>2026-12-09T23:49:03+08:00</lastmod>
   </url><url>
-    <loc>https://blog.oyuanzi.top/tags/wireshark/</loc>
-    <lastmod>2026-01-05T21:38:23+08:00</lastmod>
+    <loc>https://blog.oyuanzi.top/cn/tags/wireshark/</loc>
+    <lastmod>2026-12-09T23:49:03+08:00</lastmod>
   </url><url>
-    <loc>https://blog.oyuanzi.top/tags/zephyr/</loc>
-    <lastmod>2026-05-01T23:59:26+08:00</lastmod>
+    <loc>https://blog.oyuanzi.top/cn/tags/zephyr/</loc>
+    <lastmod>2026-12-09T23:49:03+08:00</lastmod>
   </url><url>
-    <loc>https://blog.oyuanzi.top/tags/front/</loc>
-    <lastmod>2025-12-28T19:39:38+08:00</lastmod>
+    <loc>https://blog.oyuanzi.top/cn/tags/%E5%89%8D%E7%AB%AF/</loc>
+    <lastmod>2026-12-09T23:49:03+08:00</lastmod>
   </url><url>
     <loc>https://blog.oyuanzi.top/cn/series/blog-development/</loc>
     <lastmod>2026-12-05T22:59:49+08:00</lastmod>
   </url><url>
-    <loc>https://blog.oyuanzi.top/tags/%E5%B9%B6%E5%8F%91%E7%BC%96%E7%A8%8B/</loc>
-    <lastmod>2026-03-18T17:58:42+08:00</lastmod>
+    <loc>https://blog.oyuanzi.top/cn/tags/%E5%B9%B6%E5%8F%91%E7%BC%96%E7%A8%8B/</loc>
+    <lastmod>2026-12-09T23:49:03+08:00</lastmod>
   </url><url>
-    <loc>https://blog.oyuanzi.top/tags/%E5%BC%80%E5%8F%91%E5%AE%9E%E8%B7%B5/</loc>
-    <lastmod>2026-08-17T15:46:58+08:00</lastmod>
+    <loc>https://blog.oyuanzi.top/cn/tags/%E5%BC%80%E5%8F%91%E5%AE%9E%E8%B7%B5/</loc>
+    <lastmod>2026-12-09T23:49:03+08:00</lastmod>
   </url><url>
     <loc>https://blog.oyuanzi.top/cn/</loc>
-    <lastmod>2026-11-24T14:00:52+08:00</lastmod>
-  </url><url>
-    <loc>https://blog.oyuanzi.top/categories/%E6%8A%80%E6%9C%AF/</loc>
-    <lastmod>2026-12-04T21:20:29+08:00</lastmod>
+    <lastmod>2026-12-09T23:49:03+08:00</lastmod>
   </url><url>
     <loc>https://blog.oyuanzi.top/cn/tech/</loc>
-    <lastmod>2026-12-05T21:13:40+08:00</lastmod>
+    <lastmod>2026-12-09T23:49:03+08:00</lastmod>
   </url><url>
     <loc>https://blog.oyuanzi.top/cn/series/ecs/</loc>
     <lastmod>2026-12-08T23:19:48+08:00</lastmod>
   </url><url>
-    <loc>https://blog.oyuanzi.top/categories/%E6%B8%B8%E6%88%8F/</loc>
-    <lastmod>2026-12-04T21:20:29+08:00</lastmod>
-  </url><url>
     <loc>https://blog.oyuanzi.top/cn/games/</loc>
-    <lastmod>2026-12-05T21:13:40+08:00</lastmod>
+    <lastmod>2026-12-09T23:49:03+08:00</lastmod>
   </url><url>
     <loc>https://blog.oyuanzi.top/cn/series/</loc>
     <lastmod>2026-12-05T22:59:49+08:00</lastmod>
@@ -488,23 +464,14 @@
     <loc>https://blog.oyuanzi.top/cn/stats/</loc>
     <lastmod>2026-12-05T21:45:23+08:00</lastmod>
   </url><url>
-    <loc>https://blog.oyuanzi.top/categories/%E7%BE%8E%E9%A3%9F/</loc>
-    <lastmod>2026-12-04T21:20:29+08:00</lastmod>
-  </url><url>
     <loc>https://blog.oyuanzi.top/cn/food/</loc>
-    <lastmod>2026-12-05T21:13:40+08:00</lastmod>
-  </url><url>
-    <loc>https://blog.oyuanzi.top/categories/%E9%9A%8F%E7%AC%94/</loc>
-    <lastmod>2026-12-04T21:20:29+08:00</lastmod>
+    <lastmod>2026-12-09T23:49:03+08:00</lastmod>
   </url><url>
     <loc>https://blog.oyuanzi.top/cn/essays/</loc>
-    <lastmod>2026-12-05T21:13:40+08:00</lastmod>
-  </url><url>
-    <loc>https://blog.oyuanzi.top/categories/%E9%A5%AE%E5%93%81/</loc>
-    <lastmod>2026-12-04T21:20:29+08:00</lastmod>
+    <lastmod>2026-12-09T23:49:03+08:00</lastmod>
   </url><url>
     <loc>https://blog.oyuanzi.top/cn/drinks/</loc>
-    <lastmod>2026-12-05T21:13:40+08:00</lastmod>
+    <lastmod>2026-12-09T23:49:03+08:00</lastmod>
   </url><url>
     <loc>https://blog.oyuanzi.top/</loc>
     <lastmod>2026-11-24T14:00:52+08:00</lastmod>

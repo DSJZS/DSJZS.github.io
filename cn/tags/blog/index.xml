@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>Blog on Yuan&#39;s Blog</title>
+    <link>https://blog.oyuanzi.top/cn/tags/blog/</link>
+    <description>Recent content in Blog on Yuan&#39;s Blog</description>
+    <generator>Hugo</generator>
+    <language>zh-cn</language>
+    <copyright>成元</copyright>
+    <atom:link href="https://blog.oyuanzi.top/cn/tags/blog/index.xml" rel="self" type="application/rss+xml" />
+    
+    <item>
+      <title>Hugo 博客永久链接</title>
+      <link>https://blog.oyuanzi.top/cn/hugo-permalink/</link>
+      <pubDate>Mon, 30 Nov 2026 13:40:00 +0800</pubDate>
+      <guid>https://blog.oyuanzi.top/cn/hugo-permalink/</guid>
+      <description>&lt;h2 id=&#34;前言&#34;&gt;前言&lt;/h2&gt;&#xA;&lt;p&gt;最近发现了&lt;strong&gt;永久链接&lt;/strong&gt;这个概念，仔细了解后，发现它能解决我当前遇到的一个问题。&lt;/p&gt;&#xA;&lt;h2 id=&#34;问题&#34;&gt;问题&lt;/h2&gt;&#xA;&lt;p&gt;我用的这个 Hugo 主题原来默认使用 &lt;code&gt;/cn/:year/:month/:slug/&lt;/code&gt; 格式生成 URL。&lt;/p&gt;&#xA;&lt;p&gt;Hugo 框架里的 &lt;code&gt;:slug&lt;/code&gt; 默认和 &lt;code&gt;:title&lt;/code&gt; 一样。而我的文章大部分是中文的，这就带来了几个问题：&lt;/p&gt;</description>
+    </item>
+    
+    <item>
+      <title>让博客文章的正文支持音乐播放</title>
+      <link>https://blog.oyuanzi.top/cn/blog-dev-08-music-player/</link>
+      <pubDate>Mon, 23 Nov 2026 16:27:26 +0800</pubDate>
+      <guid>https://blog.oyuanzi.top/cn/blog-dev-08-music-player/</guid>
+      <description>&lt;h2 id=&#34;前言&#34;&gt;前言&lt;/h2&gt;&#xA;&lt;p&gt;最近有了一个在文章中添加音乐播放器的需求，于是搜了一下资料，发现还是比较简单的。&lt;/p&gt;&#xA;&lt;h2 id=&#34;音乐播放&#34;&gt;音乐播放&lt;/h2&gt;&#xA;&lt;p&gt;阅读&lt;a href=&#34;#%E5%8F%82%E8%80%83%E8%B5%84%E6%96%99&#34;&gt;参考资料&lt;/a&gt;后，我发现通过 APlayer 和 MetingJS 库能够很轻松的实现在文章中内嵌音乐的播放功能。&lt;/p&gt;&#xA;&lt;p&gt;原本还想自己配置一下的，不过现在有 AI 工具了，干啥都方便，索性让 Codex 照着&lt;a href=&#34;#%E5%8F%82%E8%80%83%E8%B5%84%E6%96%99&#34;&gt;参考资料&lt;/a&gt;添加支持好了，没有什么可以说的。&lt;/p&gt;</description>
+    </item>
+    
+    <item>
+      <title>我开始写博客的理由</title>
+      <link>https://blog.oyuanzi.top/cn/why-i-write-a-blog/</link>
+      <pubDate>Sat, 11 Jul 2026 16:55:33 +0800</pubDate>
+      <guid>https://blog.oyuanzi.top/cn/why-i-write-a-blog/</guid>
+      <description>&lt;h2 id=&#34;前言&#34;&gt;前言&lt;/h2&gt;&#xA;&lt;p&gt;这篇说说我为什么写博客吧。&lt;/p&gt;&#xA;&lt;p&gt;其实在 &lt;a href=&#34;https://blog.oyuanzi.top/cn/hello-world/&#34;&gt;Hello World&lt;/a&gt; 那篇或者其后的几篇博客就应该说了。只不过那段时间比较混乱，心也静不下来，留不出时间去写这些。&lt;/p&gt;&#xA;&lt;p&gt;现在稍微好了点，有时间静下心来写博客了。这点从我今年七月份的博客产量应该也可以看出来。相比于五六月份，我这个月写的博客真多啊。&lt;del&gt;我真勤奋。😎&lt;/del&gt;&lt;/p&gt;</description>
+    </item>
+    
+    <item>
+      <title>域名的购买与托管以及搜索引擎收录</title>
+      <link>https://blog.oyuanzi.top/cn/blog-dev-02-domain-hosting-indexing/</link>
+      <pubDate>Tue, 07 Jul 2026 14:01:34 +0800</pubDate>
+      <guid>https://blog.oyuanzi.top/cn/blog-dev-02-domain-hosting-indexing/</guid>
+      <description>&lt;h2 id=&#34;前言&#34;&gt;前言&lt;/h2&gt;&#xA;&lt;p&gt;今天整了个域名 &lt;code&gt;masterji.top&lt;/code&gt; 给博客做自定义域名了。&lt;/p&gt;&#xA;&lt;p&gt;为什么非要整个域名了？因为 Google Search Console 貌似无法抓取 &lt;code&gt;https://dsjzs.github.io/sitemap.xml&lt;/code&gt; 之类的站点地图，一定要买个域名然后抓取 &lt;code&gt;https://masterji.top/sitemap.xml&lt;/code&gt; 之类的才行，所以我就整了个域名。&lt;/p&gt;</description>
+    </item>
+    
+    <item>
+      <title>更换主题为 hugo-paged</title>
+      <link>https://blog.oyuanzi.top/cn/blog-dev-01-theme-and-features/</link>
+      <pubDate>Mon, 06 Jul 2026 12:53:28 +0800</pubDate>
+      <guid>https://blog.oyuanzi.top/cn/blog-dev-01-theme-and-features/</guid>
+      <description>&lt;h2 id=&#34;前言&#34;&gt;前言&lt;/h2&gt;&#xA;&lt;p&gt;近几天有空，正好折腾一下博客，改改看不顺眼的地方。&lt;/p&gt;&#xA;&lt;p&gt;对于&lt;a href=&#34;https://blog.oyuanzi.top/cn/series/blog-development&#34;&gt;&lt;strong&gt;博客开发日志&lt;/strong&gt;&lt;/a&gt;这个新系列，我也说不准它到底算教程、站点更新日志，还是单纯对自己网站的吐槽——可能都有吧。也许今天这篇只是记录，下一篇就成了教程呢。&lt;/p&gt;&#xA;&lt;p&gt;总之，只要我对博客站点做了什么修改，就会在博客开发系列里写一篇文章，权当给自己留个档，也顺便给可能有同样需求的人一个参考。&lt;/p&gt;</description>
+    </item>
+    
+  </channel>
+</rss>

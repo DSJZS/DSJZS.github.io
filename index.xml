@@ -66,7 +66,7 @@
     </item>
     
     <item>
-      <title>人生总是这样</title>
+      <title>被委托指导学弟后的一些想法</title>
       <link>https://blog.oyuanzi.top/cn/life-is-like-this/</link>
       <pubDate>Sun, 22 Nov 2026 20:12:48 +0800</pubDate>
       <guid>https://blog.oyuanzi.top/cn/life-is-like-this/</guid>
@@ -95,14 +95,6 @@
       <pubDate>Mon, 28 Sep 2026 14:37:17 +0800</pubDate>
       <guid>https://blog.oyuanzi.top/cn/sqlite-01-introduction/</guid>
       <description>&lt;h2 id=&#34;前言&#34;&gt;前言&lt;/h2&gt;&#xA;&lt;p&gt;最近复习项目，十分的无趣。我这个人还是喜欢搞些新玩意。&lt;/p&gt;&#xA;&lt;p&gt;于是以类似“奖励自己”的形式每天给自己留一点时间，这点时间可以随便学一点东西。最近打算学一下 SQLite。&lt;/p&gt;</description>
-    </item>
-    
-    <item>
-      <title>2026年中秋杂谈</title>
-      <link>https://blog.oyuanzi.top/cn/2026-mid-autumn-reflections/</link>
-      <pubDate>Fri, 25 Sep 2026 22:34:38 +0800</pubDate>
-      <guid>https://blog.oyuanzi.top/cn/2026-mid-autumn-reflections/</guid>
-      <description>&lt;h2 id=&#34;前言&#34;&gt;前言&lt;/h2&gt;&#xA;&lt;p&gt;这大概是我在学校待的最后一个中秋节了吧，毕竟我似乎没有考研的打算。&lt;/p&gt;&#xA;&lt;p&gt;放假闲着无事（大概），于是写一下我的想法吧。&lt;/p&gt;&#xA;&lt;h2 id=&#34;正文&#34;&gt;正文&lt;/h2&gt;&#xA;&lt;p&gt;就不起什么奇怪的小节名字，直接叫“正文”好了，毕竟只是随便说说而已。&lt;/p&gt;</description>
     </item>
     
     <item>
@@ -154,19 +146,11 @@
     </item>
     
     <item>
-      <title>大三暑假总结🤔</title>
+      <title>大三暑假总结</title>
       <link>https://blog.oyuanzi.top/cn/junior-year-summer-review/</link>
       <pubDate>Sun, 23 Aug 2026 23:15:38 +0800</pubDate>
       <guid>https://blog.oyuanzi.top/cn/junior-year-summer-review/</guid>
       <description>&lt;h2 id=&#34;前言&#34;&gt;前言&lt;/h2&gt;&#xA;&lt;p&gt;顾名思义，这篇文章是对大三暑假的一次总结，主要写写这个暑假里我做过的事情。&lt;/p&gt;&#xA;&lt;p&gt;这篇文章并不是一次写完的。最早的一部分写于 7 月 30 日凌晨，也就是“&lt;a href=&#34;#%E6%B5%8F%E8%A7%88%E5%89%8D%E8%BE%88%E5%8D%9A%E5%AE%A2%E5%90%8E%E7%9A%84%E6%84%9F%E6%82%9F&#34;&gt;浏览前辈博客后的感悟&lt;/a&gt;”一节下的三个小节。另有一些段落摘自 8 月 14 日的草稿，其余主体则集中写于 8 月 21 日至 23 日。为了避免时间混乱，后文会尽量写明具体日期。&lt;/p&gt;</description>
-    </item>
-    
-    <item>
-      <title>为什么有电脑，我还是更想玩手机？</title>
-      <link>https://blog.oyuanzi.top/cn/why-i-prefer-phone-to-computer/</link>
-      <pubDate>Thu, 20 Aug 2026 10:23:22 +0800</pubDate>
-      <guid>https://blog.oyuanzi.top/cn/why-i-prefer-phone-to-computer/</guid>
-      <description>&lt;h2 id=&#34;前言&#34;&gt;前言&lt;/h2&gt;&#xA;&lt;p&gt;最近被推荐了一个 App，也就是谜底科技的 OffScreen。这个软件可以记录用户每天使用手机的时长，还内置了很多挑战、数据统计和专注功能，帮助用户减少手机使用，缓解“手机上瘾”的问题。&lt;/p&gt;</description>
     </item>
     
     <item>
@@ -215,22 +199,6 @@
       <pubDate>Wed, 12 Aug 2026 10:34:42 +0800</pubDate>
       <guid>https://blog.oyuanzi.top/cn/android-01-app-concepts/</guid>
       <description>&lt;h2 id=&#34;前言&#34;&gt;前言&lt;/h2&gt;&#xA;&lt;p&gt;在开始学习 Android 应用开发前，先把几个容易混在一起的概念理清楚。&lt;/p&gt;&#xA;&lt;p&gt;Android 应用开发和 Android 系统开发有什么区别？原生应用开发为什么既有 Java，又有 Kotlin？Flutter 又属于什么？&lt;/p&gt;</description>
-    </item>
-    
-    <item>
-      <title>胃病、糖水与压力</title>
-      <link>https://blog.oyuanzi.top/cn/stomach-sugar-water-and-stress/</link>
-      <pubDate>Sat, 08 Aug 2026 15:55:23 +0800</pubDate>
-      <guid>https://blog.oyuanzi.top/cn/stomach-sugar-water-and-stress/</guid>
-      <description>&lt;h2 id=&#34;前言&#34;&gt;前言&lt;/h2&gt;&#xA;&lt;p&gt;昨天是周五，下班后和同事一起去 K*C 吃饭。不知道吃什么，于是点了一份最基础的套餐。出餐后拿到手一看，一个鸡肉堡、一个红豆派，以及一杯可乐。量很少，一会儿就吃完了，于是和同事告别回家了。&lt;/p&gt;</description>
-    </item>
-    
-    <item>
-      <title>正计时专注法</title>
-      <link>https://blog.oyuanzi.top/cn/count-up-focus-method/</link>
-      <pubDate>Sat, 01 Aug 2026 23:19:27 +0800</pubDate>
-      <guid>https://blog.oyuanzi.top/cn/count-up-focus-method/</guid>
-      <description>&lt;h2 id=&#34;前言&#34;&gt;前言&lt;/h2&gt;&#xA;&lt;p&gt;之前，我一直使用番茄钟来帮助自己学习和工作。但是，番茄钟是基于倒计时的。经常是我还没有做完一件事情，或者还没有休息好，计时器就突然响了。&lt;/p&gt;&#xA;&lt;p&gt;因此我最近打算换一个让我保持专注的方法。找了半天，我发现了一种比较适合自己的正计时方法，在这里记录并分享一下。&lt;/p&gt;</description>
     </item>
     
     <item>
@@ -306,15 +274,7 @@
     </item>
     
     <item>
-      <title>谈谈小圈子里别人对我的“刻板印象”</title>
-      <link>https://blog.oyuanzi.top/cn/small-circle-stereotypes/</link>
-      <pubDate>Thu, 16 Jul 2026 00:52:28 +0800</pubDate>
-      <guid>https://blog.oyuanzi.top/cn/small-circle-stereotypes/</guid>
-      <description>&lt;h2 id=&#34;前言&#34;&gt;前言&lt;/h2&gt;&#xA;&lt;p&gt;从小到大，尤其是在上学的时候，我一直长期和同一群人待在一起，时间久了，也没觉得有什么奇怪的。但是开始实习以后，周围的环境变了，我感觉到了一丝变化。&lt;/p&gt;</description>
-    </item>
-    
-    <item>
-      <title>一直努力，但还是“碌碌无为”的我</title>
+      <title>那些得不到结果的努力</title>
       <link>https://blog.oyuanzi.top/cn/striving-and-feeling-unaccomplished/</link>
       <pubDate>Wed, 15 Jul 2026 23:00:16 +0800</pubDate>
       <guid>https://blog.oyuanzi.top/cn/striving-and-feeling-unaccomplished/</guid>

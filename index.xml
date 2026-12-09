@@ -10,15 +10,15 @@
     <atom:link href="https://blog.oyuanzi.top/index.xml" rel="self" type="application/rss+xml" />
     
     <item>
-      <title>通过 frp 的端口转发功能实现内网穿透</title>
+      <title>基于 frp 的端口转发功能实现内网穿透</title>
       <link>https://blog.oyuanzi.top/cn/frp-port-forwarding-intranet-access/</link>
       <pubDate>Wed, 02 Dec 2026 22:33:51 +0800</pubDate>
       <guid>https://blog.oyuanzi.top/cn/frp-port-forwarding-intranet-access/</guid>
-      <description>&lt;h2 id=&#34;前言&#34;&gt;前言&lt;/h2&gt;&#xA;&lt;p&gt;在《&lt;a href=&#34;https://blog.oyuanzi.top/cn/ssh-port-forwarding-intranet-access/&#34;&gt;通过 SSH 端口转发实现内网穿透&lt;/a&gt;》一文中我也说到，本来我是想直接学 frp 的，结果半路去学了用 SSH 实现内网穿透。&lt;/p&gt;&#xA;&lt;p&gt;不过，后来和好朋友们一起联机玩游戏时，发现还是得用 frp 之类的软件。SSH 用来接入 shell 控制设备还行，用来玩游戏就有点不稳定。&lt;/p&gt;</description>
+      <description>&lt;h2 id=&#34;前言&#34;&gt;前言&lt;/h2&gt;&#xA;&lt;p&gt;在《&lt;a href=&#34;https://blog.oyuanzi.top/cn/ssh-port-forwarding-intranet-access/&#34;&gt;基于 SSH 端口转发实现内网穿透&lt;/a&gt;》一文中我也说到，本来我是想直接学 frp 的，结果半路去学了用 SSH 实现内网穿透。&lt;/p&gt;&#xA;&lt;p&gt;不过，后来和好朋友们一起联机玩游戏时，发现还是得用 frp 之类的软件。SSH 用来接入 shell 控制设备还行，用来玩游戏就有点不稳定。&lt;/p&gt;</description>
     </item>
     
     <item>
-      <title>通过 SSH 的端口转发功能实现内网穿透</title>
+      <title>基于 SSH 的端口转发功能实现内网穿透</title>
       <link>https://blog.oyuanzi.top/cn/ssh-port-forwarding-intranet-access/</link>
       <pubDate>Tue, 01 Dec 2026 21:35:47 +0800</pubDate>
       <guid>https://blog.oyuanzi.top/cn/ssh-port-forwarding-intranet-access/</guid>
@@ -34,11 +34,11 @@
     </item>
     
     <item>
-      <title>永久链接</title>
+      <title>Hugo 博客永久链接</title>
       <link>https://blog.oyuanzi.top/cn/hugo-permalink/</link>
       <pubDate>Mon, 30 Nov 2026 13:40:00 +0800</pubDate>
       <guid>https://blog.oyuanzi.top/cn/hugo-permalink/</guid>
-      <description>&lt;h2 id=&#34;前言&#34;&gt;前言&lt;/h2&gt;&#xA;&lt;p&gt;最近发现了&lt;strong&gt;永久链接&lt;/strong&gt;这个概念，仔细了解后，发现它能解决我当前遇到的一个问题。&lt;/p&gt;&#xA;&lt;h2 id=&#34;问题&#34;&gt;问题&lt;/h2&gt;&#xA;&lt;p&gt;我用的这个 Hugo 主题原来默认使用 &lt;code&gt;/cn/:year/:month/:slug/&lt;/code&gt; 格式生成 URL。&lt;/p&gt;&#xA;&lt;p&gt;我主要发布中文文章，所以标题也都是中文，而 &lt;code&gt;:slug&lt;/code&gt; 默认会用标题替换，这就带来了几个问题：&lt;/p&gt;</description>
+      <description>&lt;h2 id=&#34;前言&#34;&gt;前言&lt;/h2&gt;&#xA;&lt;p&gt;最近发现了&lt;strong&gt;永久链接&lt;/strong&gt;这个概念，仔细了解后，发现它能解决我当前遇到的一个问题。&lt;/p&gt;&#xA;&lt;h2 id=&#34;问题&#34;&gt;问题&lt;/h2&gt;&#xA;&lt;p&gt;我用的这个 Hugo 主题原来默认使用 &lt;code&gt;/cn/:year/:month/:slug/&lt;/code&gt; 格式生成 URL。&lt;/p&gt;&#xA;&lt;p&gt;Hugo 框架里的 &lt;code&gt;:slug&lt;/code&gt; 默认和 &lt;code&gt;:title&lt;/code&gt; 一样。而我的文章大部分是中文的，这就带来了几个问题：&lt;/p&gt;</description>
     </item>
     
     <item>
@@ -46,7 +46,7 @@
       <link>https://blog.oyuanzi.top/cn/server-port-timeout/</link>
       <pubDate>Mon, 30 Nov 2026 12:41:12 +0800</pubDate>
       <guid>https://blog.oyuanzi.top/cn/server-port-timeout/</guid>
-      <description>&lt;h2 id=&#34;前言&#34;&gt;前言&lt;/h2&gt;&#xA;&lt;p&gt;最近测试服务器上部署的软件时，怎么也 Ping 不通。由于是第一次配置服务器，很多地方不太了解，为了解决这个问题花了不少时间，这里记录一下。&lt;/p&gt;&#xA;&lt;h2 id=&#34;场景&#34;&gt;场景&lt;/h2&gt;&#xA;&lt;p&gt;最近想在服务器上用 Docker 部署一个 counter 容器，用于网站的各种计数功能。&lt;/p&gt;</description>
+      <description>&lt;h2 id=&#34;前言&#34;&gt;前言&lt;/h2&gt;&#xA;&lt;p&gt;最近测试服务器上部署的软件时，怎么也 Ping 不通。由于是第一次配置服务器，很多地方不太了解，为了解决这个问题花了不少时间，这里记录一下。&lt;/p&gt;&#xA;&lt;h2 id=&#34;场景&#34;&gt;场景&lt;/h2&gt;&#xA;&lt;p&gt;最近想在服务器上用 Docker 部署一个 moe-counter 容器，用于网站的各种计数功能。&lt;/p&gt;</description>
     </item>
     
     <item>
@@ -58,11 +58,11 @@
     </item>
     
     <item>
-      <title>音乐播放</title>
+      <title>让博客文章的正文支持音乐播放</title>
       <link>https://blog.oyuanzi.top/cn/blog-dev-08-music-player/</link>
       <pubDate>Mon, 23 Nov 2026 16:27:26 +0800</pubDate>
       <guid>https://blog.oyuanzi.top/cn/blog-dev-08-music-player/</guid>
-      <description>&lt;h2 id=&#34;前言&#34;&gt;前言&lt;/h2&gt;&#xA;&lt;p&gt;最近有了一个在文章中添加音乐播放器的需求，于是搜了一下资料，发现还是比较简单的。&lt;/p&gt;&#xA;&lt;h2 id=&#34;音乐播放&#34;&gt;音乐播放&lt;/h2&gt;&#xA;&lt;p&gt;现在有 AI 工具了，干啥都方便。让 Codex 阅读提供的&lt;a href=&#34;#%E5%8F%82%E8%80%83%E8%B5%84%E6%96%99&#34;&gt;参考资料&lt;/a&gt;添加对应的支持就行了，没有什么可以说的。&lt;/p&gt;&#xA;&lt;p&gt;配置好后如果想播放《Happy》，仿照下面的语句写就行了。&lt;/p&gt;</description>
+      <description>&lt;h2 id=&#34;前言&#34;&gt;前言&lt;/h2&gt;&#xA;&lt;p&gt;最近有了一个在文章中添加音乐播放器的需求，于是搜了一下资料，发现还是比较简单的。&lt;/p&gt;&#xA;&lt;h2 id=&#34;音乐播放&#34;&gt;音乐播放&lt;/h2&gt;&#xA;&lt;p&gt;阅读&lt;a href=&#34;#%E5%8F%82%E8%80%83%E8%B5%84%E6%96%99&#34;&gt;参考资料&lt;/a&gt;后，我发现通过 APlayer 和 MetingJS 库能够很轻松的实现在文章中内嵌音乐的播放功能。&lt;/p&gt;&#xA;&lt;p&gt;原本还想自己配置一下的，不过现在有 AI 工具了，干啥都方便，索性让 Codex 照着&lt;a href=&#34;#%E5%8F%82%E8%80%83%E8%B5%84%E6%96%99&#34;&gt;参考资料&lt;/a&gt;添加支持好了，没有什么可以说的。&lt;/p&gt;</description>
     </item>
     
     <item>
@@ -202,14 +202,6 @@
     </item>
     
     <item>
-      <title>导航栏的更新</title>
-      <link>https://blog.oyuanzi.top/cn/blog-dev-06-navigation-update/</link>
-      <pubDate>Sat, 15 Aug 2026 21:28:28 +0800</pubDate>
-      <guid>https://blog.oyuanzi.top/cn/blog-dev-06-navigation-update/</guid>
-      <description>&lt;h2 id=&#34;前言&#34;&gt;前言&lt;/h2&gt;&#xA;&lt;p&gt;最近我觉得将所有内容都混在“日志”里有点难以浏览。一堆标题放在一起，很难快速找到自己想看的内容。&lt;/p&gt;&#xA;&lt;p&gt;有时我想找一篇技术博客，却要先翻过一堆生活博客。有时又想看看自己已经写了哪些系列，混在一起同样很难找。&lt;/p&gt;</description>
-    </item>
-    
-    <item>
       <title>Kotlin 语法入门</title>
       <link>https://blog.oyuanzi.top/cn/android-02-kotlin-basics/</link>
       <pubDate>Wed, 12 Aug 2026 10:35:02 +0800</pubDate>
@@ -226,22 +218,6 @@
     </item>
     
     <item>
-      <title>获取 RSS 以订阅博客</title>
-      <link>https://blog.oyuanzi.top/cn/blog-dev-05-rss-subscription/</link>
-      <pubDate>Tue, 11 Aug 2026 10:39:51 +0800</pubDate>
-      <guid>https://blog.oyuanzi.top/cn/blog-dev-05-rss-subscription/</guid>
-      <description>&lt;h2 id=&#34;前言&#34;&gt;前言&lt;/h2&gt;&#xA;&lt;p&gt;最近发现了很多大佬的博客，内容都十分有意思，对我也有很大帮助。&lt;/p&gt;&#xA;&lt;p&gt;之前，我都是收藏他们博客的首页，然后在浏览器的收藏夹中进行整理。后来发现这种方法效率有点低，因为即使博客更新了，浏览器也不会提醒我。我只能手动打开收藏夹中的网站，逐个检查有没有更新。&lt;/p&gt;</description>
-    </item>
-    
-    <item>
-      <title>利用 AI 辅助写作</title>
-      <link>https://blog.oyuanzi.top/cn/blog-dev-04-ai-assisted-writing/</link>
-      <pubDate>Sun, 09 Aug 2026 19:26:36 +0800</pubDate>
-      <guid>https://blog.oyuanzi.top/cn/blog-dev-04-ai-assisted-writing/</guid>
-      <description>&lt;h2 id=&#34;前言&#34;&gt;前言&lt;/h2&gt;&#xA;&lt;p&gt;刚过去的 7 月，我发了不少文章。大部分内容仍然是我自己用键盘敲出来的，少数已经开始让 AI 参与编辑和整理。我也是在这个过程中才发现，写一篇博客，最耗时的部分有时候反而不是技术内容。&lt;/p&gt;</description>
-    </item>
-    
-    <item>
       <title>胃病、糖水与压力</title>
       <link>https://blog.oyuanzi.top/cn/stomach-sugar-water-and-stress/</link>
       <pubDate>Sat, 08 Aug 2026 15:55:23 +0800</pubDate>
@@ -254,7 +230,7 @@
       <link>https://blog.oyuanzi.top/cn/count-up-focus-method/</link>
       <pubDate>Sat, 01 Aug 2026 23:19:27 +0800</pubDate>
       <guid>https://blog.oyuanzi.top/cn/count-up-focus-method/</guid>
-      <description>&lt;h2 id=&#34;前言&#34;&gt;前言&lt;/h2&gt;&#xA;&lt;p&gt;之前，我一直使用番茄钟来帮助自己学习和工作。&lt;/p&gt;&#xA;&lt;p&gt;但是，番茄钟是基于倒计时的。经常是我还没有做完一件事情，或者还没有休息好，计时器就突然响了。&lt;/p&gt;&#xA;&lt;p&gt;因此我最近打算换一个让我保持专注的方法。&lt;/p&gt;</description>
+      <description>&lt;h2 id=&#34;前言&#34;&gt;前言&lt;/h2&gt;&#xA;&lt;p&gt;之前，我一直使用番茄钟来帮助自己学习和工作。但是，番茄钟是基于倒计时的。经常是我还没有做完一件事情，或者还没有休息好，计时器就突然响了。&lt;/p&gt;&#xA;&lt;p&gt;因此我最近打算换一个让我保持专注的方法。找了半天，我发现了一种比较适合自己的正计时方法，在这里记录并分享一下。&lt;/p&gt;</description>
     </item>
     
     <item>
@@ -334,15 +310,15 @@
       <link>https://blog.oyuanzi.top/cn/small-circle-stereotypes/</link>
       <pubDate>Thu, 16 Jul 2026 00:52:28 +0800</pubDate>
       <guid>https://blog.oyuanzi.top/cn/small-circle-stereotypes/</guid>
-      <description>&lt;h2 id=&#34;前言&#34;&gt;前言&lt;/h2&gt;&#xA;&lt;p&gt;从小到大，尤其是在上学的时候，我一直长期和同一群人待在一起，时间久了，也没觉得这有什么特别的。&lt;/p&gt;&#xA;&lt;p&gt;但是开始实习以后，周围的环境变了，我的感受也变得很不一样。&lt;/p&gt;</description>
+      <description>&lt;h2 id=&#34;前言&#34;&gt;前言&lt;/h2&gt;&#xA;&lt;p&gt;从小到大，尤其是在上学的时候，我一直长期和同一群人待在一起，时间久了，也没觉得有什么奇怪的。但是开始实习以后，周围的环境变了，我感觉到了一丝变化。&lt;/p&gt;</description>
     </item>
     
     <item>
-      <title>一边努力，一边觉得自己“碌碌无为”</title>
+      <title>一直努力，但还是“碌碌无为”的我</title>
       <link>https://blog.oyuanzi.top/cn/striving-and-feeling-unaccomplished/</link>
       <pubDate>Wed, 15 Jul 2026 23:00:16 +0800</pubDate>
       <guid>https://blog.oyuanzi.top/cn/striving-and-feeling-unaccomplished/</guid>
-      <description>&lt;h2 id=&#34;前言&#34;&gt;前言&lt;/h2&gt;&#xA;&lt;p&gt;看到标题，你应该也能感觉到，这很矛盾，对吧？&lt;/p&gt;&#xA;&lt;p&gt;一个人怎么会一边努力，一边又觉得自己碌碌无为呢？是不是哪里搞错了？&lt;/p&gt;&#xA;&lt;p&gt;比如，他只是表面上一套、背地里一套，实际上根本没有自己表现出来的那么努力？&lt;/p&gt;</description>
+      <description>&lt;h2 id=&#34;前言&#34;&gt;前言&lt;/h2&gt;&#xA;&lt;p&gt;从朴素的观念来看，一个努力的人将来大概率不会成为一个碌碌无为的人。&lt;/p&gt;&#xA;&lt;p&gt;如果一个在外界看来很努力的人，最后没有取得比较好的结果，那么外界或许会认为，他只是表面上一套、背地里一套，实际上根本没有自己表现出来的那么努力。又或者，这只是一种自我感动，虽然看起来很努力，但从一开始就选错了方向，最后不过是南辕北辙罢了。&lt;/p&gt;</description>
     </item>
     
     <item>
@@ -362,11 +338,11 @@
     </item>
     
     <item>
-      <title>我为什么写博客？</title>
+      <title>我开始写博客的理由</title>
       <link>https://blog.oyuanzi.top/cn/why-i-write-a-blog/</link>
       <pubDate>Sat, 11 Jul 2026 16:55:33 +0800</pubDate>
       <guid>https://blog.oyuanzi.top/cn/why-i-write-a-blog/</guid>
-      <description>&lt;h2 id=&#34;前言&#34;&gt;前言&lt;/h2&gt;&#xA;&lt;p&gt;这篇说说我为什么写博客吧。&lt;/p&gt;&#xA;&lt;p&gt;其实在 &lt;a href=&#34;https://blog.oyuanzi.top/cn/hello-world/&#34;&gt;Hello World&lt;/a&gt; 那篇或者其后的几篇博客就应该说了。&lt;/p&gt;&#xA;&lt;p&gt;只不过那段时间比较混乱，心也静不下来，留不出时间去写这些。&lt;/p&gt;&#xA;&lt;p&gt;现在稍微好了点，有时间静下心来写博客了。&lt;/p&gt;</description>
+      <description>&lt;h2 id=&#34;前言&#34;&gt;前言&lt;/h2&gt;&#xA;&lt;p&gt;这篇说说我为什么写博客吧。&lt;/p&gt;&#xA;&lt;p&gt;其实在 &lt;a href=&#34;https://blog.oyuanzi.top/cn/hello-world/&#34;&gt;Hello World&lt;/a&gt; 那篇或者其后的几篇博客就应该说了。只不过那段时间比较混乱，心也静不下来，留不出时间去写这些。&lt;/p&gt;&#xA;&lt;p&gt;现在稍微好了点，有时间静下心来写博客了。这点从我今年七月份的博客产量应该也可以看出来。相比于五六月份，我这个月写的博客真多啊。&lt;del&gt;我真勤奋。😎&lt;/del&gt;&lt;/p&gt;</description>
     </item>
     
     <item>
@@ -382,7 +358,7 @@
       <link>https://blog.oyuanzi.top/cn/blog-dev-02-domain-hosting-indexing/</link>
       <pubDate>Tue, 07 Jul 2026 14:01:34 +0800</pubDate>
       <guid>https://blog.oyuanzi.top/cn/blog-dev-02-domain-hosting-indexing/</guid>
-      <description>&lt;h2 id=&#34;前言&#34;&gt;前言&lt;/h2&gt;&#xA;&lt;p&gt;今天整了个域名 &lt;code&gt;masterji.top&lt;/code&gt; 给博客做自定义域名了。&lt;/p&gt;&#xA;&lt;p&gt;为什么非要整个域名了？我在&lt;a href=&#34;https://blog.oyuanzi.top/cn/blog-dev-01-theme-and-features/#%E6%96%B0%E5%A2%9E%E4%B8%8E%E6%9B%B4%E6%94%B9%E7%9A%84%E5%8A%9F%E8%83%BD&#34;&gt;博客开发(1)&lt;/a&gt;中有提到过，因为 Google Search Console 貌似无法抓取 &lt;code&gt;https://dsjzs.github.io/sitemap.xml&lt;/code&gt; 之类的站点地图，一定要买个域名然后抓取 &lt;code&gt;https://masterji.top/sitemap.xml&lt;/code&gt; 之类的才行，所以我就整了个域名。&lt;/p&gt;</description>
+      <description>&lt;h2 id=&#34;前言&#34;&gt;前言&lt;/h2&gt;&#xA;&lt;p&gt;今天整了个域名 &lt;code&gt;masterji.top&lt;/code&gt; 给博客做自定义域名了。&lt;/p&gt;&#xA;&lt;p&gt;为什么非要整个域名了？因为 Google Search Console 貌似无法抓取 &lt;code&gt;https://dsjzs.github.io/sitemap.xml&lt;/code&gt; 之类的站点地图，一定要买个域名然后抓取 &lt;code&gt;https://masterji.top/sitemap.xml&lt;/code&gt; 之类的才行，所以我就整了个域名。&lt;/p&gt;</description>
     </item>
     
     <item>
@@ -394,19 +370,19 @@
     </item>
     
     <item>
-      <title>博客主题更改后我的一些心里话</title>
+      <title>我真的变成二次元老资历了吗？</title>
       <link>https://blog.oyuanzi.top/cn/thoughts-after-theme-change/</link>
       <pubDate>Mon, 06 Jul 2026 13:53:28 +0800</pubDate>
       <guid>https://blog.oyuanzi.top/cn/thoughts-after-theme-change/</guid>
-      <description>&lt;h2 id=&#34;前言&#34;&gt;前言&lt;/h2&gt;&#xA;&lt;p&gt;也是好久没有更新博客了，最近一直比较忙，没有什么动力更新，也不知道说些什么。这次站点更新了不少东西，具体变化见&lt;a href=&#34;https://blog.oyuanzi.top/cn/blog-dev-01-theme-and-features/&#34;&gt;博客开发&lt;/a&gt;，这里就说说关于这次更新我的一些想法。&lt;/p&gt;&#xA;&lt;h2 id=&#34;变化的缘由&#34;&gt;变化的缘由&lt;/h2&gt;&#xA;&lt;p&gt;先说一下站点的变化吧，如果你之前来过我的博客，你会看到这样的主页：&lt;/p&gt;</description>
+      <description>&lt;h2 id=&#34;前言&#34;&gt;前言&lt;/h2&gt;&#xA;&lt;p&gt;也是好久没有发布新的博客文章了。最近一直比较忙，没有什么动力更新，也不知道说些什么。&lt;/p&gt;&#xA;&lt;p&gt;这次站点更新了不少东西，具体变化见&lt;a href=&#34;https://blog.oyuanzi.top/cn/blog-dev-01-theme-and-features/&#34;&gt;《更换主题为 hugo-paged》&lt;/a&gt;。&lt;/p&gt;</description>
     </item>
     
     <item>
-      <title>主题的更改以及功能的更新</title>
+      <title>更换主题为 hugo-paged</title>
       <link>https://blog.oyuanzi.top/cn/blog-dev-01-theme-and-features/</link>
       <pubDate>Mon, 06 Jul 2026 12:53:28 +0800</pubDate>
       <guid>https://blog.oyuanzi.top/cn/blog-dev-01-theme-and-features/</guid>
-      <description>&lt;h2 id=&#34;前言&#34;&gt;前言&lt;/h2&gt;&#xA;&lt;p&gt;近几天有空，正好更新一下站点，说说有什么变化的地方。&lt;/p&gt;&#xA;&lt;p&gt;对于&lt;strong&gt;博客开发&lt;/strong&gt;这个新系列，我也说不准它到底算教程、站点更新日志，还是单纯对自己网站的吐槽——可能都有吧。也许今天这篇只是记录，下一篇就成了教程呢。&lt;/p&gt;</description>
+      <description>&lt;h2 id=&#34;前言&#34;&gt;前言&lt;/h2&gt;&#xA;&lt;p&gt;近几天有空，正好折腾一下博客，改改看不顺眼的地方。&lt;/p&gt;&#xA;&lt;p&gt;对于&lt;a href=&#34;https://blog.oyuanzi.top/cn/series/blog-development&#34;&gt;&lt;strong&gt;博客开发日志&lt;/strong&gt;&lt;/a&gt;这个新系列，我也说不准它到底算教程、站点更新日志，还是单纯对自己网站的吐槽——可能都有吧。也许今天这篇只是记录，下一篇就成了教程呢。&lt;/p&gt;&#xA;&lt;p&gt;总之，只要我对博客站点做了什么修改，就会在博客开发系列里写一篇文章，权当给自己留个档，也顺便给可能有同样需求的人一个参考。&lt;/p&gt;</description>
     </item>
     
     <item>
@@ -702,7 +678,7 @@
       <link>https://blog.oyuanzi.top/cn/2025-year-end-review/</link>
       <pubDate>Wed, 31 Dec 2025 23:43:52 +0800</pubDate>
       <guid>https://blog.oyuanzi.top/cn/2025-year-end-review/</guid>
-      <description>&lt;h2 id=&#34;开场白&#34;&gt;开场白&lt;/h2&gt;&#xA;&lt;p&gt;这个网站也是迎来了它的第一个元旦，可喜可贺。&lt;/p&gt;&#xA;&lt;p&gt;&lt;del&gt;虽然还没几天&lt;/del&gt;&lt;/p&gt;&#xA;&lt;p&gt;回想这一年也是经历了很多很多的事情，很难一一说清，如今就挑几件比较重要的事情来说吧。&lt;/p&gt;&#xA;&lt;h2 id=&#34;2025年的上半年&#34;&gt;2025年的上半年&lt;/h2&gt;&#xA;&lt;p&gt;上半年最印象深刻的就是电赛了。当时选的是E题，也就是激光瞄准。&lt;/p&gt;</description>
+      <description>&lt;h2 id=&#34;开场白&#34;&gt;开场白&lt;/h2&gt;&#xA;&lt;p&gt;这个网站也是迎来了它的第一个元旦，可喜可贺。&lt;del&gt;虽然还没几天。&lt;/del&gt;&lt;/p&gt;&#xA;&lt;p&gt;回想这一年也是经历了很多很多的事情，很难一一说清，如今就挑几件比较重要的事情来说吧。&lt;/p&gt;</description>
     </item>
     
     <item>
@@ -726,7 +702,7 @@
       <link>https://blog.oyuanzi.top/cn/hugo-config-rant/</link>
       <pubDate>Thu, 25 Dec 2025 15:11:10 +0800</pubDate>
       <guid>https://blog.oyuanzi.top/cn/hugo-config-rant/</guid>
-      <description>&lt;h1 id=&#34;事情的缘由&#34;&gt;事情的缘由&lt;/h1&gt;&#xA;&lt;p&gt;最近学习各种协议、组件等等，发现了很多大佬的博客，想着昨天休息，也没啥活动，于是心血来潮准备搞个个人博客网站。一开始照着&lt;a href=&#34;https://www.bilibili.com/video/BV1bovfeaEtQ/?spm_id_from=333.1391.0.0&amp;amp;p=4&amp;amp;vd_source=9b2ee795ef170df3280fc7223c9f92b8&#34;&gt;B站上的教程&lt;/a&gt;搭建的无比顺利，搭建完之后虽然页面啥也没有，但总算能发布博客了。今天&lt;del&gt;没事找事&lt;/del&gt;看着博客的画风特别丑陋，而且按键也不符合我的习惯，于是就开始折腾Hugo框架设置。然后我的🧠就💥了。&lt;/p&gt;&#xA;&lt;h1 id=&#34;个人的吐槽&#34;&gt;个人的吐槽&lt;/h1&gt;&#xA;&lt;p&gt;鉴于本人的专业，完全没学过网站的设计，CCS 还有 HTML 啥的那是完全不懂啊，看着跟天书一样，在经历了4~5个小时的折磨之后，也是照猫画虎复制粘贴终于搞出来了几个基本的功能了🥲。&#xA;以后根据需求慢慢加吧，盲目加功能还是不可取😌。&lt;/p&gt;</description>
+      <description>&lt;h2 id=&#34;事情的缘由&#34;&gt;事情的缘由&lt;/h2&gt;&#xA;&lt;p&gt;最近学习各种协议、组件等等，发现了很多大佬的博客，想着昨天休息，也没啥活动，于是心血来潮准备搞个个人博客网站。&lt;/p&gt;&#xA;&lt;p&gt;一开始照着&lt;a href=&#34;https://www.bilibili.com/video/BV1bovfeaEtQ/?p=4&amp;amp;share_source=copy_web&amp;amp;vd_source=2c22fcb2df198ddace36c3512bfb0ccf&#34;&gt;B站上的教程&lt;/a&gt;搭建的无比顺利，搭建完之后虽然页面啥也没有，但总算能发布博客了。&lt;/p&gt;&#xA;&lt;p&gt;今天&lt;del&gt;没事找事&lt;/del&gt;看着博客的画风特别丑陋，而且按键也不符合我的习惯，于是就开始折腾Hugo框架设置。然后我的🧠就💥了。&lt;/p&gt;</description>
     </item>
     
     <item>

@@ -6,12 +6,12 @@
     <meta name="viewport" content="width=device-width, initial-scale=1">
     
     
-    <title>通过 frp 的端口转发功能实现内网穿透 - Yuan&#39;s Blog</title>
-    <meta property="og:title" content="通过 frp 的端口转发功能实现内网穿透 - Yuan&#39;s Blog">
+    <title>基于 frp 的端口转发功能实现内网穿透 - Yuan&#39;s Blog</title>
+    <meta property="og:title" content="基于 frp 的端口转发功能实现内网穿透 - Yuan&#39;s Blog">
     
     
       
-      <meta name="description" content="在《通过 SSH 端口转发实现内网穿透》一文中我也说到，本来我是想直接学 frp 的，结果半路去学了用 SSH 实现内网穿透。
+      <meta name="description" content="在《基于 SSH 端口转发实现内网穿透》一文中我也说到，本来我是想直接学 frp 的，结果半路去学了用 SSH 实现内网穿透。
 [&amp;hellip;] 不过，后来和好朋友们一起联机玩游戏时，发现还是得用 frp 之类的软件。SSH 用来接入 shell 控制设备还行，用来玩游戏就有点不稳定。
 [&amp;hellip;] frp 可以说是我遇到的最好安装的软件之一了,官方直接提供各平台的二进制文件，都不需要 &amp;hellip;">
       
@@ -62,7 +62,7 @@
     <div class="menu"><span><a href="/">首页</a></span><span><a href="/cn/about/">关于</a></span><span><a href="/cn/series/">系列</a></span><span class="active"><a href="/cn/tech/" aria-current="location">技术</a></span><span><a href="/cn/essays/">随笔</a></span><details class="menu-dropdown ">
         <summary>吃喝玩乐</summary>
         <div class="menu-dropdown-links"><a href="/cn/food/">美食</a><a href="/cn/drinks/">饮品</a><a href="/cn/games/">游戏</a></div>
-      </details><span><a href="/cn/">归档</a></span><span class="optional"><a href="/en/about/">EN</a></span>
+      </details><span><a href="/cn/">归档</a></span><span><a href="/cn/stats/">统计</a></span><span class="optional"><a href="/en/about/">EN</a></span>
     </div>
     </nav>
 
@@ -70,7 +70,7 @@
 
 
 <div class="article-meta">
-<h1 class="title">通过 frp 的端口转发功能实现内网穿透</h1>
+<h1 class="title">基于 frp 的端口转发功能实现内网穿透</h1>
 
 
 <h3 class="meta-line post-meta-line">
@@ -85,15 +85,15 @@
 <span class="author">成元</span>
 <span class="meta-sep"> / </span>
 <span class="date">2026-12-02</span><span class="meta-sep"> / </span>
-<span class="word-count">约 945 字</span>
+<span class="word-count">约 451 字</span>
 <span class="meta-sep"> / </span>
-<span class="reading-time">预计阅读 2 分钟</span>
+<span class="reading-time">预计阅读 1 分钟</span>
 <span class="meta-sep"> / </span>
 <span class="page-views"><span data-moe-page-views>—</span> 次浏览</span>
 
 
   </span>
-  <span class="term"><span>&lt; </span><a href="/categories/%E6%8A%80%E6%9C%AF/" class="term-cat">技术</a><span> &gt;</span><span class="term-sep"> • </span><span>[ </span><a href="/tags/linux/" class="term-tag">Linux</a><span> ]</span></span>
+  <span class="term"><span>&lt; </span><a href="/categories/%E6%8A%80%E6%9C%AF/" class="term-cat">技术</a><span> &gt;</span></span>
 </h3>
 
 </div>
@@ -109,18 +109,13 @@
     <li><a href="#前言"><span class="toc-link-label">前言</span></a></li>
     <li><a href="#软件获取"><span class="toc-link-label">软件获取</span></a></li>
     <li><a href="#用法"><span class="toc-link-label">用法</span></a></li>
-    <li><a href="#示例"><span class="toc-link-label">示例</span></a>
-      <ul>
-        <li><a href="#饥荒联机版开服"><span class="toc-link-label">饥荒联机版开服</span></a></li>
-      </ul>
-    </li>
     <li><a href="#结语"><span class="toc-link-label">结语</span></a></li>
   </ul>
 </nav>
 
 
 <h2 id="前言">前言</h2>
-<p>在《<a href="/cn/ssh-port-forwarding-intranet-access/">通过 SSH 端口转发实现内网穿透</a>》一文中我也说到，本来我是想直接学 frp 的，结果半路去学了用 SSH 实现内网穿透。</p>
+<p>在《<a href="/cn/ssh-port-forwarding-intranet-access/">基于 SSH 端口转发实现内网穿透</a>》一文中我也说到，本来我是想直接学 frp 的，结果半路去学了用 SSH 实现内网穿透。</p>
 <p>不过，后来和好朋友们一起联机玩游戏时，发现还是得用 frp 之类的软件。SSH 用来接入 shell 控制设备还行，用来玩游戏就有点不稳定。</p>
 <h2 id="软件获取">软件获取</h2>
 <p>frp 可以说是我遇到的最好安装的软件之一了,官方直接提供各平台的二进制文件，都不需要自己编译。</p>
@@ -147,55 +142,7 @@ frpc  frpc.toml frps frps.toml LICENSE
 <pre><code class="language-shell">$ ./frps -c frps.toml
 </code></pre>
 <p>便能建立连接。</p>
-<p>至于配置文件怎么编写，可以参考下面的<a href="#%E7%A4%BA%E4%BE%8B">示例</a>。更具体的配置方式请百度或者问 AI。</p>
-<h2 id="示例">示例</h2>
-<h3 id="饥荒联机版开服">饥荒联机版开服</h3>
-<p>饥荒联机版的 Steam 好友联机简直没法正常游玩，不是找不到房间，就是卡掉线。</p>
-<p>我和朋友们玩的时候实在受不了了，于是打算买一台带公网 IP 的服务器，自己建服游玩。但能直接跑饥荒的云服务器一般都比较贵。</p>
-<p>所以折中的方案是用一台性能足够、价格较低的云服务器做中转，通过内网穿透连接我家用电脑上运行的饥荒服务器。</p>
-<p>饥荒的一个游戏房间需要用到两个服务器端口，一个用于主世界（一般为 10999），一个用于洞穴（一般为 10998）。</p>
-<p>了解到这一点后，我们用 frp 转发这两个端口，就可以实现内网穿透。</p>
-<p>云服务器上的 frps 配置文件可以这样写：</p>
-<pre><code class="language-toml">bindPort =39824
-
-auth.method = &quot;token&quot;
-auth.token = &quot;2cd094f9a20fa2fd6482e990b9ab85c809b64fb174dd5dc6a7d0f57de5472237&quot;
-
-transport.tls.force = true
-transport.tcpMux = true
-</code></pre>
-<p>客户端上的 frpc 配置文件可以这样写：</p>
-<pre><code class="language-toml">serverAddr = &quot;服务器的公网 IP&quot;
-serverPort = 39824
-
-auth.method = &quot;token&quot;
-auth.token = &quot;2cd094f9a20fa2fd6482e990b9ab85c809b64fb174dd5dc6a7d0f57de5472237&quot;
-
-transport.protocol = &quot;tcp&quot;
-transport.tls.enable = true
-transport.tcpMux = true
-
-[[proxies]]
-name = &quot;dst-master&quot;
-type = &quot;udp&quot;
-localIP = &quot;127.0.0.1&quot;
-localPort = 10999
-remotePort = 10999
-
-[[proxies]]
-name = &quot;dst-caves&quot;
-type = &quot;udp&quot;
-localIP = &quot;127.0.0.1&quot;
-localPort = 10998
-remotePort = 10998
-</code></pre>
-<p>然后分别启动 frps 和 frpc 实现内网穿透。</p>
-<p>注意不要泄漏 token。不必和我写的一样，可以使用 <code>openssl rand -hex 32</code> 生成。</p>
-<p>记得在云服务器的防火墙（或者安全组）中开放 <code>serverPort</code> 对应的端口，以及 10999 和 10998 端口。</p>
-<p>最后在饥荒联机版的主页面打开控制他，输入</p>
-<pre><code>c_connect(&quot;服务器的公网 IP&quot;, 10999)
-</code></pre>
-<p>即可进入房间。</p>
+<p>至于配置文件怎么编写，可以根据具体的需求查阅手册或者问 AI。</p>
 <h2 id="结语">结语</h2>
 <p>也是完成前几天制定的学习计划了。</p>
 <p>记得不要在要求保密的环境中使用 frp！</p>
@@ -203,7 +150,7 @@ remotePort = 10998
 
 <nav class="post-nav fullwidth">
   <span></span>
-  <span><a href="/cn/ssh-port-forwarding-intranet-access/">通过 SSH 的端口转发功能实现内网穿透</a> &rarr;</span>
+  <span><a href="/cn/ssh-port-forwarding-intranet-access/">基于 SSH 的端口转发功能实现内网穿透</a> &rarr;</span>
 </nav>
 <hr>
 <div class="giscus-comments fullwidth">
@@ -243,7 +190,7 @@ remotePort = 10998
   data-moe-total-id="d039071e8430880ca95b9d203e387e6f"
   data-moe-record-page="true"></script><script src="/js/menu-dropdown.js" defer></script>
   
-  <span class="moe-counter" style="align-items: center; display: flex; justify-content: center" data-moe-counter="page" data-moe-theme="moebooru" data-moe-scale="1"><img alt="通过 frp 的端口转发功能实现内网穿透 views" hidden><span></span></span>
+  <span class="moe-counter" style="align-items: center; display: flex; justify-content: center" data-moe-counter="page" data-moe-theme="moebooru" data-moe-scale="1"><img alt="基于 frp 的端口转发功能实现内网穿透 views" hidden><span></span></span>
   
   
   

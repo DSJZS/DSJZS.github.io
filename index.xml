@@ -26,6 +26,14 @@
     </item>
     
     <item>
+      <title>基于 OpenVPN 组建虚拟专用网络</title>
+      <link>https://blog.oyuanzi.top/cn/openvpn-virtual-lan/</link>
+      <pubDate>Tue, 08 Dec 2026 21:56:14 +0800</pubDate>
+      <guid>https://blog.oyuanzi.top/cn/openvpn-virtual-lan/</guid>
+      <description>&lt;h2 id=&#34;前言&#34;&gt;前言&lt;/h2&gt;&#xA;&lt;p&gt;最近快到寒假了，也没什么事情做。于是便打算和朋友们玩玩联机游戏。&lt;/p&gt;&#xA;&lt;p&gt;但是众所周知，直接通过 Steam 联机的话，网络质量太差了，根本没法愉快地玩耍。常常没玩一会儿，就因为极高的延迟根本动不了，或者干脆掉线了。&lt;/p&gt;</description>
+    </item>
+    
+    <item>
       <title>基于 frp 的端口转发功能实现内网穿透</title>
       <link>https://blog.oyuanzi.top/cn/frp-port-forwarding-intranet-access/</link>
       <pubDate>Wed, 02 Dec 2026 22:33:51 +0800</pubDate>

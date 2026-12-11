@@ -158,6 +158,9 @@ blockquote.alert-error {
   border-left-width: 2px;
   padding: 0 0 0 1em;
 }
+.changelog .main > ul > li > strong:first-child {
+  font-family: ui-monospace, monospace;
+}
 .giscus-comments {
   margin-top: 2rem;
 }

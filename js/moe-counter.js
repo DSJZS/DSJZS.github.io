@@ -1,14 +1,16 @@
 (() => {
   const script = document.currentScript;
-  const { moeUrl, moePageId, moeTotalId, moeRecordPage } = script.dataset;
+  const { moeUrl, moePageId, moeTotalId, statsUrl, statsPath, pageStatsEnabled } = script.dataset;
   const baseURL = moeUrl.replace(/\/+$/, "");
   const pageBadges = document.querySelectorAll('[data-moe-counter="page"]');
   const totalBadges = document.querySelectorAll('[data-moe-counter="total"]');
   const pageViews = document.querySelectorAll("[data-moe-page-views]");
 
-  const request = async (path) => {
-    const response = await fetch(`${baseURL}${path}`, { cache: "no-store" });
-    if (!response.ok) throw new Error(`Moe-Counter: HTTP ${response.status}`);
+  const requestStats = async (path) => {
+    const url = new URL(statsUrl);
+    if (path) url.searchParams.set("path", path);
+    const response = await fetch(url.href, { cache: "no-store" });
+    if (!response.ok) throw new Error(`Stats API: HTTP ${response.status}`);
     return response.json();
   };
 
@@ -50,25 +52,20 @@
   };
 
   const validCount = (value) => Number.isSafeInteger(value) && value >= 0;
-  if (moeRecordPage === "true") {
-    request(`/record/@${moePageId}`)
-      .then(() => request(`/api/stats/series/${moePageId}`))
-      .then(({ total }) => {
-        if (!validCount(total)) return;
-        for (const element of pageViews) element.textContent = total;
-        showBadges(pageBadges, moePageId, total);
+  if (pageStatsEnabled === "true") {
+    requestStats(statsPath)
+      .then(({ pv }) => {
+        if (!validCount(pv)) return;
+        for (const element of pageViews) element.textContent = pv;
+        showBadges(pageBadges, moePageId, pv);
       })
       .catch((error) => console.warn(error));
+  }
 
-    request(`/record/@${moeTotalId}`)
-      .then(({ num }) => {
-        if (validCount(num)) showBadges(totalBadges, moeTotalId, num);
-      })
-      .catch((error) => console.warn(error));
-  } else if (totalBadges.length) {
-    request(`/api/stats/series/${moeTotalId}`)
-      .then(({ total }) => {
-        if (validCount(total)) showBadges(totalBadges, moeTotalId, total);
+  if (totalBadges.length) {
+    requestStats()
+      .then(({ pv }) => {
+        if (validCount(pv)) showBadges(totalBadges, moeTotalId, pv);
       })
       .catch((error) => console.warn(error));
   }

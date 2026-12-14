@@ -1,0 +1,218 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    
+    
+    <title>Hugo 博客利用 Umami 显示文章数据 - Yuan&#39;s Blog</title>
+    <meta property="og:title" content="Hugo 博客利用 Umami 显示文章数据 - Yuan&#39;s Blog">
+    
+    
+      
+      <meta name="description" content="本文不是用来介绍 Umami 是什么以及怎么配置的，如果想知道可以浏览下面的资料：
+[&amp;hellip;] 除此以外，通过浏览器还可以搜到许多前人写的博客、视频等资料。这里就不多说了。
+[&amp;hellip;] 本文主要说一说，怎么在静态博客的文章页面上从 Umami 服务获取并显示浏览量等数据。
+[&amp;hellip;] 之前我一直使用 Moe-Counter 来记录浏览量，但是现在看来它过于“原始”了， &amp;hellip;">
+      
+    
+
+    
+
+    
+
+    
+    
+    <link rel="stylesheet" href="/css/style.css">
+    
+    
+    
+    <link rel="stylesheet" href="/css/fonts.css">
+    
+    
+    
+    
+    
+    <link rel="stylesheet" href="/css/custom.cdb7aa9fa8ced2a73864370f5b22123da87ab17014b91509b8e5dfe59b094c3c.css">
+    
+    
+    <link rel="icon" href="/img/favicon.ico">
+<link rel="stylesheet" href="https://indestructibletype.com/fonts/Jost.css">
+<script defer src="https://analytics.oyuanzi.top/script.js" data-website-id="364ed111-af19-45fb-ac57-b07decce7575" data-domains="blog.oyuanzi.top"></script>
+
+  </head>
+
+  
+  
+  
+  <body class="single cn">
+    <div class="crop-h"></div><div class="crop-v"></div><div class="crop-c"></div>
+    <nav class="nav-top small">
+    <div class="logo">
+    
+      
+      
+      <a href="/">
+      
+      <img src="/img/avatar.png" alt="Yuan&#39;s Blog" />
+      
+      </a>
+    
+    </div>
+    <div class="menu"><span><a href="/">首页</a></span><span><a href="/cn/about/">关于</a></span><span><a href="/cn/series/">系列</a></span><span class="active"><a href="/cn/tech/" aria-current="location">技术</a></span><span><a href="/cn/essays/">随笔</a></span><details class="menu-dropdown ">
+        <summary>吃喝玩乐</summary>
+        <div class="menu-dropdown-links"><a href="/cn/food/">美食</a><a href="/cn/drinks/">饮品</a><a href="/cn/games/">游戏</a></div>
+      </details><span><a href="/cn/">归档</a></span><span><a href="/cn/stats/">统计</a></span><span class="optional"><a href="/en/about/">EN</a></span>
+    </div>
+    </nav>
+
+
+
+
+<div class="article-meta">
+<h1 class="title">Hugo 博客利用 Umami 显示文章数据</h1>
+
+
+<h3 class="meta-line post-meta-line">
+  <span>
+  
+
+
+
+
+
+
+<span class="author">成元</span>
+<span class="meta-sep"> / </span>
+<span class="date">2026-12-14</span><span class="meta-sep"> / </span>
+<span class="word-count">约 896 字</span>
+<span class="meta-sep"> / </span>
+<span class="reading-time">预计阅读 2 分钟</span>
+<span class="meta-sep"> / </span>
+<span class="page-views"><span data-moe-page-views>—</span> 次浏览</span>
+
+
+  </span>
+  <span class="term"><span>&lt; </span><a href="/cn/tech/" class="term-cat">技术</a><span> &gt;</span><span class="term-sep"> • </span><span>[ </span><a href="/cn/tags/blog/" class="term-tag">Blog</a><span> ]</span></span>
+</h3>
+
+</div>
+
+<div class="main">
+
+
+
+
+
+<nav id="TableOfContents">
+  <ul>
+    <li><a href="#前言"><span class="toc-link-label">前言</span></a></li>
+    <li><a href="#遇到的问题"><span class="toc-link-label">遇到的问题</span></a></li>
+    <li><a href="#我的办法"><span class="toc-link-label">我的办法</span></a></li>
+    <li><a href="#小插曲"><span class="toc-link-label">小插曲</span></a></li>
+    <li><a href="#参考文章"><span class="toc-link-label">参考文章</span></a></li>
+  </ul>
+</nav>
+
+
+<h2 id="前言">前言</h2>
+<p>本文不是用来介绍 Umami 是什么以及怎么配置的，如果想知道可以浏览下面的资料：</p>
+<ul>
+<li>Umami 的<a href="https://umami.is/">官网</a>和<a href="https://github.com/umami-software/umami"> GitHub 仓库</a></li>
+<li><a href="https://blog.xhwen.cn/posts/blog/deploy-umami-with-docker/">部署 Umami 服务统计博客的访客数、浏览量  | Wen</a></li>
+</ul>
+<p>除此以外，通过浏览器还可以搜到许多前人写的博客、视频等资料。这里就不多说了。</p>
+<p>本文主要说一说，怎么在静态博客的文章页面上从 Umami 服务获取并显示浏览量等数据。</p>
+<p>之前我一直使用 Moe-Counter 来记录浏览量，但是现在看来它过于“原始”了，功能太少了，只适合返回萌萌哒的数字图片。</p>
+<h2 id="遇到的问题">遇到的问题</h2>
+<p>看了别人的文章，又问了 AI，我了解到，要通过 Umami 的 API 获取 PV、UV 等数据，需要进行身份验证。我找到两种方式：</p>
+<ul>
+<li>向登录接口发送账号和密码，获取一个 token，再用它请求数据。</li>
+<li>在 Umami 的设置页面创建 API Key，用它请求数据。</li>
+</ul>
+<p>不管用哪种方式，如果让前端直接请求 Umami 的这些接口，就得把账号、密码、token 或 API Key 等认证信息放在前端。</p>
+<p>虽然我的网站没什么价值，但暴露这些信息总归不安全，让人吃不下饭、睡不着觉，浑身难受。</p>
+<h2 id="我的办法">我的办法</h2>
+<p>我首先想到的办法是让 Nginx 代为添加 API Key。</p>
+<p>前端发送不带认证信息的请求，Nginx 匹配请求路径，在转发给 Umami 时添加认证请求头。</p>
+<p>这么做理论上也行，但是我没法筛选返回的字段，同时耦合了，后续如果想要换一个统计服务，前端也得改。</p>
+<p>后来读到了<a href="https://blog.xhwen.cn/posts/blog/umami-server-api-analytics-guide/">《Umami API 获取访客数 / 浏览量 / 访问次数 / 在线人数》</a>，感觉他的思路不错。</p>
+<p>我完全可以写一个独立的转发服务负责接收前端的访问，然后转发给实际的统计服务，最后按照一个我定义的格式返回给前端。即保护了关键数据，又做到了解耦。</p>
+<p>虽然我没学过 Go 语言，但还是打算和原文章一样，用 Go 写一个服务。因为 Go 和 C 一样，编译成一个二进制文件就能直接部署并执行了，比较方便。再说了，现在 AI 能力这么强，直接“许愿”就行了()</p>
+<h2 id="小插曲">小插曲</h2>
+<p>一开始，我让转发服务监听 <code>127.0.0.1:port</code>，再配置 Nginx 容器，把对应的请求转发到这里。结果从外部怎么访问都不行。</p>
+<p>后来才意识到 Nginx 容器处于一个桥接网络，它的 <code>127.0.0.1:port</code> 和服务器的  <code>127.0.0.1:port</code> 不是一个东西。</p>
+<p>研究了一下怎么查询 Docker 网桥的网关地址，最后让转发服务监听这个地址，再让 Nginx 向它转发，问题就解决了。</p>
+<h2 id="参考文章">参考文章</h2>
+<p><a href="#%E5%89%8D%E8%A8%80">前言</a>里已经提到了一部分，这里就不重复了。</p>
+<p><a href="https://blog.xhwen.cn/posts/blog/umami-server-api-analytics-guide/">Umami API 获取访客数 / 浏览量 / 访问次数 / 在线人数 | Wen</a></p>
+
+<nav class="post-nav fullwidth">
+  <span></span>
+  <span><a href="/cn/posts/civilization-6-multiplayer/">文明 6 联机方法与实践</a> &rarr;</span>
+</nav>
+<hr>
+<div class="giscus-comments fullwidth">
+<script src="https://giscus.app/client.js"
+  data-repo="DSJZS/DSJZS.github.io"
+  data-repo-id="R_kgDOQuMMVg"
+  data-category="Announcements"
+  data-category-id="DIC_kwDOQuMMVs4C0OeT"
+  data-mapping="pathname"
+  data-strict="0"
+  data-reactions-enabled="1"
+  data-emit-metadata="0"
+  data-input-position="bottom"
+  data-theme="preferred_color_scheme"
+  data-lang="zh-CN"
+  crossorigin="anonymous"
+  async>
+</script>
+</div>
+
+</div>
+  <footer class="small">
+  
+  <script src="//cdn.jsdelivr.net/npm/@xiee/utils/js/fix-toc.min.js" defer></script>
+<script src="//cdn.jsdelivr.net/npm/@xiee/utils/js/key-buttons.min.js" defer></script>
+<link rel="stylesheet" href="//cdn.jsdelivr.net/npm/@xiee/utils/css/key-buttons.min.css">
+<script src="//cdn.jsdelivr.net/npm/@xiee/utils/js/heading-anchor.min.js" defer></script>
+<script src="//cdn.jsdelivr.net/npm/@xiee/utils/js/external-link.min.js" defer></script>
+<script src="//cdn.jsdelivr.net/npm/@xiee/utils/js/fullwidth.min.js" defer></script>
+<script src="/js/moe-counter.js?v=f4c53ee96dede090178c1942c81c2f9275aca6f7ed7a0b8731838b7c677c7be4" defer
+  data-moe-url="https://count.oyuanzi.top"
+  data-stats-url="https://analytics.oyuanzi.top/api/stats"
+  data-stats-path="/cn/posts/hugo-umami-stats/"
+  data-moe-page-id="c79e7cac8f7fe106e4daac1e623d12fb"
+  data-moe-total-id="d039071e8430880ca95b9d203e387e6f"
+  data-page-stats-enabled="true"></script><script src="/js/menu-dropdown.js" defer></script>
+  
+  <span class="moe-counter" style="align-items: center; display: flex; justify-content: center" data-moe-counter="page" data-moe-theme="moebooru" data-moe-scale="1"><img alt="Hugo 博客利用 Umami 显示文章数据 views" hidden><span></span></span>
+  
+  
+  
+  <hr/>
+  
+  
+  <p class="nav-bottom">
+    <span>© 成元 2025 - 2026</span>
+    <span class="menu-bottom">
+
+
+
+  
+
+
+<a href="https://creativecommons.org/licenses/by-nc-sa/4.0/">版权</a>
+<a href="/cn/index.xml" type="application/rss+xml" title="RSS 订阅">订阅</a>
+<a href="/cn/changelog/">更新</a>
+<a href="#">登顶</a>
+
+</span>
+  </p>
+  
+  </footer>
+  </body>
+</html>
+

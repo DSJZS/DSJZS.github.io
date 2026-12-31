@@ -10,6 +10,14 @@
     <atom:link href="https://blog.oyuanzi.top/index.xml" rel="self" type="application/rss+xml" />
     
     <item>
+      <title>2026 年年终总结</title>
+      <link>https://blog.oyuanzi.top/cn/posts/2026-year-end-review/</link>
+      <pubDate>Thu, 31 Dec 2026 23:59:59 +0800</pubDate>
+      <guid>https://blog.oyuanzi.top/cn/posts/2026-year-end-review/</guid>
+      <description>往原址览之：&lt;a href=&#34;https://blog.oyuanzi.top/cn/posts/2026-year-end-review/&#34;&gt;https://blog.oyuanzi.top/cn/posts/2026-year-end-review/&lt;/a&gt;</description>
+    </item>
+    
+    <item>
       <title>Hugo 博客利用 Umami 显示文章数据</title>
       <link>https://blog.oyuanzi.top/cn/posts/hugo-umami-stats/</link>
       <pubDate>Mon, 14 Dec 2026 22:15:53 +0800</pubDate>
@@ -271,14 +279,6 @@
       <pubDate>Fri, 24 Jul 2026 16:02:33 +0800</pubDate>
       <guid>https://blog.oyuanzi.top/cn/posts/markdown-01-basics/</guid>
       <description>往原址览之：&lt;a href=&#34;https://blog.oyuanzi.top/cn/posts/markdown-01-basics/&#34;&gt;https://blog.oyuanzi.top/cn/posts/markdown-01-basics/&lt;/a&gt;</description>
-    </item>
-    
-    <item>
-      <title>LeetCode Hot 100</title>
-      <link>https://blog.oyuanzi.top/cn/posts/leetcode-hot-100/</link>
-      <pubDate>Fri, 24 Jul 2026 00:01:51 +0800</pubDate>
-      <guid>https://blog.oyuanzi.top/cn/posts/leetcode-hot-100/</guid>
-      <description>往原址览之：&lt;a href=&#34;https://blog.oyuanzi.top/cn/posts/leetcode-hot-100/&#34;&gt;https://blog.oyuanzi.top/cn/posts/leetcode-hot-100/&lt;/a&gt;</description>
     </item>
     
     <item>

@@ -2,6 +2,9 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
   xmlns:xhtml="http://www.w3.org/1999/xhtml">
   <url>
+    <loc>https://blog.oyuanzi.top/cn/posts/2026-year-end-review/</loc>
+    <lastmod>2026-12-31T20:04:10+08:00</lastmod>
+  </url><url>
     <loc>https://blog.oyuanzi.top/cn/posts/hugo-umami-stats/</loc>
     <lastmod>2026-12-14T23:00:02+08:00</lastmod>
   </url><url>
@@ -99,9 +102,6 @@
     <lastmod>2026-12-14T23:00:02+08:00</lastmod>
   </url><url>
     <loc>https://blog.oyuanzi.top/cn/posts/markdown-01-basics/</loc>
-    <lastmod>2026-12-14T23:00:02+08:00</lastmod>
-  </url><url>
-    <loc>https://blog.oyuanzi.top/cn/posts/leetcode-hot-100/</loc>
     <lastmod>2026-12-14T23:00:02+08:00</lastmod>
   </url><url>
     <loc>https://blog.oyuanzi.top/cn/posts/dev-practice-01-documentation-value/</loc>
@@ -465,7 +465,7 @@
     <lastmod>2026-12-14T23:00:02+08:00</lastmod>
   </url><url>
     <loc>https://blog.oyuanzi.top/cn/changelog/</loc>
-    <lastmod>2026-12-14T23:00:02+08:00</lastmod>
+    <lastmod>2026-12-31T20:03:10+08:00</lastmod>
   </url><url>
     <loc>https://blog.oyuanzi.top/cn/games/</loc>
     <lastmod>2026-12-09T23:49:03+08:00</lastmod>
